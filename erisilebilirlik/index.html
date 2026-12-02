@@ -1,1 +1,2728 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erişilebilirlik Test Rehberi ve Denetim Kontrol Listesi (WCAG-EM)</title>
+  <style>
+/* Tailwind 3.4.17 ile önceden derlendi (CDN yok). Yazı tipi: sitenin kendi /fonts klasörü. */
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.fixed{position:fixed}.absolute{position:absolute}.sticky{position:sticky}.inset-0{inset:0}.top-0{top:0}.top-32{top:8rem}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mr-1\.5{margin-right:.375rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-10{margin-top:2.5rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.block{display:block}.flex{display:flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1\.5{height:.375rem}.h-2\.5{height:.625rem}.h-5{height:1.25rem}.h-full{height:100%}.max-h-\[90vh\]{max-height:90vh}.min-h-screen{min-height:100vh}.w-5{width:1.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.list-decimal{list-style-type:decimal}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-5{gap:1.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-8{padding:2rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pb-3{padding-bottom:.75rem}.pl-4{padding-left:1rem}.pl-5{padding-left:1.25rem}.pt-1{padding-top:.25rem}.pt-2\.5{padding-top:.625rem}.pt-3{padding-top:.75rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.outline{outline-style:solid}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.hover\:opacity-80:hover{opacity:.8}.disabled\:opacity-40:disabled{opacity:.4}@media (min-width:640px){.sm\:col-span-2{grid-column:span 2/span 2}.sm\:block{display:block}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-4{padding:1rem}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:items-start{align-items:flex-start}}@media (min-width:1024px){.lg\:block{display:block}.lg\:hidden{display:none}.lg\:w-80{width:20rem}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}}
 
+    /* Tema Değişkenleri: Açık, Koyu ve Yüksek Kontrast (Windows Forced-Colors uyumlu) */
+    :root, [data-theme="light"] {
+      --bg-app: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-accent-soft: #eff6ff;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --accent-text: #ffffff;
+      --focus-ring: #2563eb;
+      --pass-bg: #dcfce7;
+      --pass-text: #14532d;
+      --pass-border: #16a34a;
+      --fail-bg: #fee2e2;
+      --fail-text: #7f1d1d;
+      --fail-border: #dc2626;
+      --na-bg: #f1f5f9;
+      --na-text: #334155;
+      --na-border: #64748b;
+      --code-bg: #0f172a;
+      --code-text: #f8fafc;
+    }
+
+    [data-theme="dark"] {
+      --bg-app: #090d16;
+      --bg-surface: #111827;
+      --bg-subtle: #1f2937;
+      --bg-accent-soft: #172554;
+      --text-primary: #f8fafc;
+      --text-secondary: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border-color: #374151;
+      --accent: #60a5fa;
+      --accent-hover: #93c5fd;
+      --accent-text: #090d16;
+      --focus-ring: #93c5fd;
+      --pass-bg: #052e16;
+      --pass-text: #86efac;
+      --pass-border: #22c55e;
+      --fail-bg: #450a0a;
+      --fail-text: #fca5a5;
+      --fail-border: #ef4444;
+      --na-bg: #1f2937;
+      --na-text: #cbd5e1;
+      --na-border: #64748b;
+      --code-bg: #030712;
+      --code-text: #e2e8f0;
+    }
+
+    [data-theme="high-contrast"] {
+      --bg-app: #000000;
+      --bg-surface: #000000;
+      --bg-subtle: #000000;
+      --bg-accent-soft: #000000;
+      --text-primary: #ffffff;
+      --text-secondary: #ffffff;
+      --text-muted: #ffff00;
+      --border-color: #ffffff;
+      --accent: #ffff00;
+      --accent-hover: #00ffff;
+      --accent-text: #000000;
+      --focus-ring: #00ffff;
+      --pass-bg: #000000;
+      --pass-text: #00ff00;
+      --pass-border: #00ff00;
+      --fail-bg: #000000;
+      --fail-text: #ff5555;
+      --fail-border: #ff5555;
+      --na-bg: #000000;
+      --na-text: #ffffff;
+      --na-border: #ffffff;
+      --code-bg: #000000;
+      --code-text: #00ff00;
+    }
+
+    body {
+      font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+      background-color: var(--bg-app);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    code, pre {
+      font-family: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;
+    }
+
+    /* WCAG 2.4.1 Atlama Bağlantısı (Skip Link) */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 1rem;
+      z-index: 9999;
+      background: var(--accent);
+      color: var(--accent-text);
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.5rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid var(--border-color);
+      transition: top 0.15s ease;
+    }
+    .skip-link:focus-visible {
+      top: 1rem;
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    /* WCAG 2.4.7 & 2.4.13 Güçlü Klavye Odak Göstergesi */
+    *:focus-visible {
+      outline: 3px solid var(--focus-ring) !important;
+      outline-offset: 2px !important;
+    }
+
+    /* Tema yardımcıları */
+    .surface-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+    }
+    .subtle-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+    }
+    .text-sec { color: var(--text-secondary); }
+    .text-mut { color: var(--text-muted); }
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-text);
+      border: 1px solid var(--accent);
+    }
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+    }
+    .btn-secondary:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    /* Durum rozetleri ve butonları */
+    .status-pass { background-color: var(--pass-bg); color: var(--pass-text); border: 1.5px solid var(--pass-border); }
+    .status-fail { background-color: var(--fail-bg); color: var(--fail-text); border: 1.5px solid var(--fail-border); }
+    .status-na { background-color: var(--na-bg); color: var(--na-text); border: 1.5px solid var(--na-border); }
+
+    /* WCAG Seviye Rozetleri */
+    .wcag-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.15rem 0.5rem;
+      border-radius: 0.375rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border: 1px solid var(--border-color);
+      background-color: var(--bg-accent-soft);
+      color: var(--text-primary);
+    }
+
+    /* Yüksek Kontrast Modu Ekstra Çizgiler */
+    [data-theme="high-contrast"] .surface-card,
+    [data-theme="high-contrast"] button,
+    [data-theme="high-contrast"] input,
+    [data-theme="high-contrast"] select,
+    [data-theme="high-contrast"] textarea,
+    [data-theme="high-contrast"] pre {
+      border-width: 2px !important;
+      border-color: #ffffff !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .surface-card { border: 1px solid #000 !important; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- WCAG 2.4.1 Atlama Bağlantısı -->
+  <a href="#main-content" class="skip-link">Ana içeriğe atla</a>
+
+  <!-- Ekran Okuyucu Canlı Bildirim Alanı (WCAG 4.1.3) -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Üst Başlık ve Kontrol Paneli -->
+  <header role="banner" class="surface-card sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="sidebar-nav"
+            class="lg:hidden btn-secondary p-2.5 rounded-lg font-semibold text-sm flex items-center gap-1.5"
+            aria-label="Modül menüsünü aç veya kapat">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <span>Modüller</span>
+          </button>
+          <div>
+            <h1 class="text-base sm:text-xl font-extrabold tracking-tight">
+              Erişilebilirlik Test Rehberi & Denetim Kontrol Listesi
+            </h1>
+            <p class="text-xs text-mut hidden sm:block">
+              WCAG 2.1 / 2.2 ve WCAG-EM Metodolojisine Dayalı Kapsamlı Denetim Aracı
+            </p>
+          </div>
+        </div>
+
+        <!-- Tema Seçici ve Dışa Aktarım Butonları -->
+        <div class="flex flex-wrap items-center gap-2 no-print">
+          <a href="/" class="btn-secondary px-3 py-1.5 rounded-lg text-xs font-semibold">← Ana siteye dön</a>
+          <div role="group" aria-label="Görünüm teması seçimi" class="flex rounded-lg overflow-hidden border" style="border-color: var(--border-color)">
+            <button type="button" data-theme-btn="light" aria-pressed="true" class="px-2.5 py-1.5 text-xs font-semibold transition">Açık</button>
+            <button type="button" data-theme-btn="dark" aria-pressed="false" class="px-2.5 py-1.5 text-xs font-semibold transition">Koyu</button>
+            <button type="button" data-theme-btn="high-contrast" aria-pressed="false" class="px-2.5 py-1.5 text-xs font-semibold transition">Yüksek Kontrast</button>
+          </div>
+
+          <button type="button" id="btn-export-md" class="btn-secondary px-3 py-1.5 rounded-lg text-xs font-semibold" title="Denetim ve bulgu raporunu Markdown olarak indir">
+            Rapor İndir (.md)
+          </button>
+          <button type="button" id="btn-export-json" class="btn-secondary px-3 py-1.5 rounded-lg text-xs font-semibold" title="Yedek JSON dosyası indir">
+            JSON Yedek
+          </button>
+          <label class="btn-secondary px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer" title="JSON yedek yükle">
+            <span>Yükle</span>
+            <input type="file" id="input-import-json" accept=".json" class="sr-only">
+          </label>
+          <button type="button" id="btn-reset-audit" class="btn-secondary px-3 py-1.5 rounded-lg text-xs font-semibold" style="color: var(--fail-text); border-color: var(--fail-border);">
+            Sıfırla
+          </button>
+        </div>
+      </div>
+
+      <!-- Genel İlerleme Çubuğu ve İstatistikler -->
+      <div class="mt-3 pt-2.5 border-t flex flex-col sm:flex-row sm:items-center justify-between gap-2" style="border-color: var(--border-color)">
+        <div class="flex-1">
+          <div class="flex justify-between text-xs font-semibold mb-1">
+            <span id="overall-progress-label">Genel Denetim İlerlemesi: %0 (0 / 0 madde)</span>
+            <span id="overall-stats-summary" class="text-mut">Geçti: 0 | Bulgu/Kaldı: 0 | Uygulanamaz: 0</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full overflow-hidden subtle-box" role="progressbar" aria-labelledby="overall-progress-label" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" id="overall-progressbar">
+            <div id="overall-progress-fill" class="h-full transition-all duration-300" style="width: 0%; background-color: var(--accent);"></div>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 no-print">
+          <button type="button" id="btn-open-issues-view" class="btn-primary px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5">
+            <span>Bulgu Raporları</span>
+            <span id="issue-count-badge" class="px-1.5 py-0.5 rounded-full text-xs bg-white text-slate-900 font-extrabold">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Denetim Oturumu Üst Bilgi (Metadata) Çubuğu -->
+  <section aria-label="Denetim Oturumu Bilgileri" class="max-w-7xl w-full mx-auto px-3 sm:px-6 pt-4 no-print">
+    <details class="surface-card rounded-xl p-3 sm:p-4" open>
+      <summary class="font-bold text-sm cursor-pointer select-none flex items-center justify-between">
+        <span>Denetim Oturumu Künyesi (WCAG-EM Adım 1 & Ortam Bilgileri)</span>
+        <span class="text-xs font-normal text-mut">Otomatik olarak tarayıcı hafızasına kaydedilir</span>
+      </summary>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-3 pt-3 border-t" style="border-color: var(--border-color)">
+        <div>
+          <label for="meta-project" class="block text-xs font-semibold mb-1">Denetlenen Ürün / URL</label>
+          <input type="text" id="meta-project" placeholder="Örn: kurumsal-portal.gov.tr" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+        </div>
+        <div>
+          <label for="meta-standard" class="block text-xs font-semibold mb-1">Hedef Standart & Seviye</label>
+          <select id="meta-standard" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+            <option value="WCAG 2.1 Seviye AA (EN 301 549)">WCAG 2.1 Seviye AA (EN 301 549)</option>
+            <option value="WCAG 2.2 Seviye AA">WCAG 2.2 Seviye AA</option>
+            <option value="WCAG 2.2 Seviye AAA">WCAG 2.2 Seviye AAA</option>
+            <option value="WCAG 2.0 Seviye AA (Section 508)">WCAG 2.0 Seviye AA (Section 508)</option>
+          </select>
+        </div>
+        <div>
+          <label for="meta-auditor" class="block text-xs font-semibold mb-1">Denetçi Adı / Ekip</label>
+          <input type="text" id="meta-auditor" placeholder="Örn: Erişilebilirlik QA Ekibi" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+        </div>
+        <div>
+          <label for="meta-env" class="block text-xs font-semibold mb-1">Test Ortamı (OS / Tarayıcı / AT)</label>
+          <input type="text" id="meta-env" placeholder="Örn: Win 11, Chrome 139, NVDA 2025.2" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- Ana Düzen: Sol Modül Gezinmesi + Sağ İçerik ve Kontrol Listesi -->
+  <div class="max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 flex-1 flex flex-col lg:flex-row gap-5">
+    
+    <!-- Sol Modül Navigasyonu -->
+    <nav id="sidebar-nav" role="navigation" aria-label="Denetim Modülleri" class="hidden lg:block w-full lg:w-80 shrink-0 no-print">
+      <div class="surface-card rounded-xl p-3 sticky top-32">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-mut px-2 mb-2">Eğitim & Denetim Modülleri (10 Modül)</h2>
+        <ul id="module-nav-list" class="space-y-1.5" role="list">
+          <!-- JS ile dinamik doldurulacak -->
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Ana İçerik Bölgesi -->
+    <main id="main-content" role="main" tabindex="-1" class="flex-1 min-w-0">
+      
+      <!-- Arama ve Filtreleme Çubuğu -->
+      <section aria-label="Arama ve Filtreleme" class="surface-card rounded-xl p-3 sm:p-4 mb-4 no-print">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label for="search-input" class="block text-xs font-semibold mb-1">Rehberde veya Kontrollerde Ara</label>
+            <input type="search" id="search-input" placeholder="Örn: klavye, 1.4.3, ekran okuyucu, modal, kontrast..." class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+          </div>
+          <div>
+            <label for="filter-wcag-level" class="block text-xs font-semibold mb-1">WCAG Uygunluk Seviyesi</label>
+            <select id="filter-wcag-level" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+              <option value="ALL">Tüm Seviyeler (A, AA, AAA)</option>
+              <option value="A">Seviye A (Temel)</option>
+              <option value="AA">Seviye AA (Standart Hedef)</option>
+              <option value="AAA">Seviye AAA (İleri Düzey)</option>
+            </select>
+          </div>
+          <div>
+            <label for="filter-check-status" class="block text-xs font-semibold mb-1">Kontrol Listesi Durumu</label>
+            <select id="filter-check-status" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+              <option value="ALL">Tüm Maddeler</option>
+              <option value="pending">Bekleyen Maddeler</option>
+              <option value="pass">Geçen Maddeler</option>
+              <option value="fail">Kaldı / Bulgu Var</option>
+              <option value="na">Uygulanamaz (N/A)</option>
+            </select>
+          </div>
+        </div>
+        <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-mut">
+          <span id="filter-result-info">Modül 1 görüntüleniyor.</span>
+          <button type="button" id="btn-clear-filters" class="underline font-semibold hover:opacity-80">Filtreleri Temizle</button>
+        </div>
+      </section>
+
+      <!-- Modül İçerik Konteyneri -->
+      <div id="module-content-area">
+        <!-- JS ile seçili modülün tüm alt başlıkları, rehberleri ve kontrol listeleri buraya render edilecek -->
+      </div>
+
+      <!-- Modüller Arası Önceki / Sonraki Geçiş Butonları -->
+      <nav aria-label="Modül Sayfalama" class="mt-6 flex items-center justify-between gap-3 no-print">
+        <button type="button" id="btn-prev-module" class="btn-secondary px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 disabled:opacity-40">
+          <span aria-hidden="true">←</span>
+          <span>Önceki Modül</span>
+        </button>
+        <span id="pagination-indicator" class="text-xs font-semibold text-mut">Modül 1 / 10</span>
+        <button type="button" id="btn-next-module" class="btn-primary px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 disabled:opacity-40">
+          <span>Sonraki Modül</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Erişilebilir Bulgu Ekleme / Düzenleme Modal Diyaloğu (WCAG 2.1.2 & 4.1.2 uyumlu) -->
+  <div id="issue-modal-backdrop" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/70" role="dialog" aria-modal="true" aria-labelledby="issue-modal-title">
+    <div class="surface-card rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-4 sm:p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 pb-3 border-b" style="border-color: var(--border-color)">
+        <div>
+          <h2 id="issue-modal-title" class="text-lg font-extrabold">Erişilebilirlik Bulgu Raporu Oluştur (WCAG-EM Adım 5)</h2>
+          <p class="text-xs text-mut mt-0.5">Bölüm 9.1 standartlarına göre geliştirici ve paydaşlar için yapılandırılmış hata kaydı.</p>
+        </div>
+        <button type="button" id="btn-close-issue-modal" class="btn-secondary px-3 py-1.5 rounded-lg text-sm font-bold" aria-label="Bulgu penceresini kapat">✕ Kapat</button>
+      </div>
+
+      <form id="issue-form" class="space-y-3 mt-4">
+        <input type="hidden" id="issue-id">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="sm:col-span-2">
+            <label for="issue-title" class="block text-xs font-bold mb-1">Bulgu Başlığı (Bileşen + Sorun + Etki) *</label>
+            <input type="text" id="issue-title" required placeholder="Örn: Ödeme formu: Kredi kartı alanlarında etiket yok - ekran okuyucu tanımlayamıyor" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+          </div>
+          <div>
+            <label for="issue-severity" class="block text-xs font-bold mb-1">Önem / Etki Derecesi *</label>
+            <select id="issue-severity" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+              <option value="Kritik (Critical)">Kritik (Erişimi Engelliyor)</option>
+              <option value="Ciddi (Serious)">Ciddi (Büyük Engel)</option>
+              <option value="Orta (Moderate)">Orta (Zorlaştırıyor)</option>
+              <option value="Düşük (Minor)">Düşük (İyileştirme)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="issue-wcag" class="block text-xs font-bold mb-1">İlgili WCAG Başarı Kriteri ve Seviyesi *</label>
+            <input type="text" id="issue-wcag" required placeholder="Örn: 1.3.1 Bilgi ve İlişkiler (Seviye A)" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+          </div>
+          <div>
+            <label for="issue-location" class="block text-xs font-bold mb-1">Sayfa / Ekran / Bileşen Konumu *</label>
+            <input type="text" id="issue-location" required placeholder="Örn: /odeme sayfası, Kart Bilgileri bölümü" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+          </div>
+        </div>
+
+        <div>
+          <label for="issue-steps" class="block text-xs font-bold mb-1">Yeniden Üretme Adımları (Adım Adım) *</label>
+          <textarea id="issue-steps" rows="3" required placeholder="1. /odeme sayfasına gidin&#10;2. Tab tuşu ile kart numarası alanına gelin&#10;3. NVDA + Firefox ile alanı dinleyin" class="w-full px-3 py-2 rounded-lg text-sm surface-card"></textarea>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="issue-expected" class="block text-xs font-bold mb-1">Beklenen Davranış (Standart Gereği) *</label>
+            <textarea id="issue-expected" rows="2" required placeholder="Ekran okuyucu 'Kart numarası, metin alanı' olarak anons etmelidir." class="w-full px-3 py-2 rounded-lg text-sm surface-card"></textarea>
+          </div>
+          <div>
+            <label for="issue-actual" class="block text-xs font-bold mb-1">Gerçekleşen Davranış (Gözlemlenen) *</label>
+            <textarea id="issue-actual" rows="2" required placeholder="Ekran okuyucu yalnızca 'Metin alanı' diyor, bağlam eksik." class="w-full px-3 py-2 rounded-lg text-sm surface-card"></textarea>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="issue-impact" class="block text-xs font-bold mb-1">Etkilenen Kullanıcı Grubu ve Etki</label>
+            <input type="text" id="issue-impact" placeholder="Örn: Görme engelli ekran okuyucu kullanıcıları işlemi tamamlayamıyor" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+          </div>
+          <div>
+            <label for="issue-remediation" class="block text-xs font-bold mb-1">Önerilen Çözüm (Teknik / Tasarım)</label>
+            <input type="text" id="issue-remediation" placeholder="Örn: <label for='cc'> etiketi ile input alanını ilişkilendirin" class="w-full px-3 py-2 rounded-lg text-sm surface-card">
+          </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-2 pt-3 border-t" style="border-color: var(--border-color)">
+          <button type="button" id="btn-cancel-issue" class="btn-secondary px-4 py-2 rounded-lg text-sm font-semibold">İptal</button>
+          <button type="submit" class="btn-primary px-5 py-2 rounded-lg text-sm font-bold">Bulguyu Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Özel Onay Diyaloğu (alert/confirm yerine WCAG uyumlu modal) -->
+  <div id="confirm-modal-backdrop" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70" role="alertdialog" aria-modal="true" aria-labelledby="confirm-modal-title" aria-describedby="confirm-modal-desc">
+    <div class="surface-card rounded-2xl max-w-md w-full p-5 shadow-2xl">
+      <h2 id="confirm-modal-title" class="text-base font-extrabold">Denetim Verilerini Sıfırla</h2>
+      <p id="confirm-modal-desc" class="text-sm text-sec mt-2">
+        Tüm kontrol listesi işaretleriniz, notlarınız ve oluşturduğunuz bulgu raporları kalıcı olarak silinecek. Bu işlem geri alınamaz. Devam etmek istiyor musunuz?
+      </p>
+      <div class="flex justify-end gap-2 mt-5">
+        <button type="button" id="btn-confirm-cancel" class="btn-secondary px-4 py-2 rounded-lg text-sm font-semibold">Vazgeç</button>
+        <button type="button" id="btn-confirm-yes" class="px-4 py-2 rounded-lg text-sm font-bold status-fail">Evet, Tümünü Sıfırla</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alt Bilgi -->
+  <footer role="contentinfo" class="surface-card mt-10 py-5 px-4 text-center text-xs text-mut border-t">
+    <p class="font-semibold">Erişilebilirlik Test Rehberi ve Denetim Kontrol Listesi — WCAG 2.1 / 2.2 & WCAG-EM Uyumlu</p>
+    <p class="mt-1">Tüm denetim ilerlemeniz tarayıcınızın yerel depolama alanında (LocalStorage) güvenle saklanır.</p>
+  </footer>
+
+  <script>
+    /**
+     * ============================================================================
+     * VERİ MODELİ: Testing Accessibility.txt Dosyasının Eksiksiz Türkçe İçeriği
+     * Tüm 10 Modül ve Alt Bölümler (Rehber + Standartlar + Kod Örnekleri + Hatalar + Kontrol Listesi)
+     * ============================================================================
+     */
+    const AUDIT_MODULES = [
+      {
+        id: "mod-1",
+        number: "Modül 1",
+        title: "Erişilebilirlik Testinin Temelleri",
+        summary: "Dış standartlara dayalı denetim mantığı, yasal/bölgesel çerçeveler (WCAG, EN 301 549, Section 508, AODA), 4 adımlı test süreci ve diğer test türlerinden farkları.",
+        sections: [
+          {
+            id: "1.1",
+            title: "1.1 Dış Standartlara Dayalı Bir Uygulama (Denetim vs. Test)",
+            wcag: [{ code: "Genel İlke", name: "Normatif Standart Uygunluğu", level: "A" }],
+            guideHtml: `
+              <p class="mb-3">Yazılım geliştirme ve kalite güvence (QA) süreçlerinde test, genellikle analistler, ürün sahipleri veya geliştirme ekipleri tarafından şirket içinde oluşturulan gereksinimlere göre sistemin doğrulanmasıdır. Ancak <strong>erişilebilirlikte durum farklıdır</strong>: Bir düğmenin müşteri istediği için mavi olup olmadığını kontrol etmeyiz; dijital ürünün uluslararası kuruluşlar veya devlet kurumları tarafından dışarıdan tanımlanan teknik standartlara uyup uymadığını değerlendiririz.</p>
+              <div class="subtle-box p-3 rounded-lg mb-3">
+                <p class="font-bold text-sm">Temel Ayrım (Denetim / Auditing):</p>
+                <p class="text-sm mt-1">Erişilebilirlik testi, dijital bir ürün ile resmi bir erişilebilirlik standardı arasındaki <strong>uygunluk boşluklarını (conformance gaps)</strong> belirleme sürecidir. Kuralları biz icat etmeyiz; mevcut kuralları uygular ve karşılanmadığında nesnel kanıtlarla raporlarız.</p>
+              </div>
+            `,
+            failures: [
+              "Erişilebilirlik değerlendirmesini kişisel tasarım tercihlerine veya öznel kullanıcı yorumlarına dayandırmak.",
+              "Uygunluk boşluklarını nesnel standart referansları olmadan belirsiz ifadelerle raporlamak."
+            ],
+            checklist: [
+              { id: "1.1-c1", text: "Değerlendirme, kurum içi öznel beklentiler yerine resmi ve kamuya açık bir erişilebilirlik standardına dayandırıldı.", level: "A" },
+              { id: "1.1-c2", text: "Tespit edilen her uygunsuzluk için engelli kullanıcılara oluşturduğu bariyer ve nesnel kanıt belgelendi.", level: "A" }
+            ]
+          },
+          {
+            id: "1.2",
+            title: "1.2 Erişilebilirlik Standartları ve Yasal/Bölgesel Bağlamlar",
+            wcag: [{ code: "WCAG / EN 301 549", name: "Bölgesel ve Yasal Standartlar", level: "AA" }],
+            guideHtml: `
+              <p class="mb-3">W3C bünyesindeki <strong>WAI (Web Erişilebilirlik Girişimi)</strong> dijital ekosistemin farklı katmanları için bir standart ailesi sürdürür:</p>
+              <ul class="list-disc pl-5 space-y-1.5 mb-3 text-sm">
+                <li><strong>WCAG (Web İçeriği Erişilebilirlik Yönergeleri):</strong> Doğrudan web ve dijital içeriğin (görme, işitme, bilişsel, hareket ve konuşma engelleri dahil) erişilebilirliğine odaklanır.</li>
+                <li><strong>ATAG (Yazma Araçları Erişilebilirlik Yönergeleri):</strong> CMS platformları ve zengin metin editörleri gibi içerik oluşturma araçlarının hem kendilerinin erişilebilir olmasını hem de yazarların erişilebilir içerik üretmesini destekler.</li>
+                <li><strong>UAAG (Kullanıcı Aracısı Erişilebilirlik Yönergeleri):</strong> Tarayıcıların ve medya oynatıcıların erişilebilirlik özelliklerini desteklemesini ve yardımcı teknolojilerle doğru etkileşim kurmasını tanımlar.</li>
+              </ul>
+              <p class="font-bold text-sm mb-1.5">Bölgesel ve Yasal Çerçeveler:</p>
+              <ul class="list-disc pl-5 space-y-1.5 text-sm">
+                <li><strong>Avrupa Birliği (EN 301 549):</strong> BİT erişilebilirliği için temel Avrupa standardıdır. Web içeriği için açıkça <strong>WCAG 2.1</strong> uyumluluğunu (ayrıca yazılım, donanım ve dokümantasyon gereksinimlerini) zorunlu kılar.</li>
+                <li><strong>Amerika Birleşik Devletleri (Section 508 & ADA Title II):</strong> Kamu kurumları ve federal tedarikçiler Section 508'e (WCAG 2.0 referanslı) uymalıdır. Eyalet ve yerel yönetimleri kapsayan ADA Title II kapsamında Adalet Bakanlığı <strong>WCAG 2.1 Seviye AA</strong>'yı önerir.</li>
+                <li><strong>Kanada (AODA & Accessible Canada Act):</strong> WCAG'yi temel referans noktası olarak uygular.</li>
+              </ul>
+            `,
+            failures: [
+              "Ürünün hizmet verdiği ülkenin veya sektörün (kamu, eğitim, sağlık, özel sektör) yasal mevzuatını kontrol etmeden standart seçmek.",
+              "İçerik yönetim sistemleri (CMS) veya tarayıcı uyumluluğu katmanlarını göz ardı etmek."
+            ],
+            checklist: [
+              { id: "1.2-c1", text: "Ürünün faaliyet gösterdiği bölge ve sektöre (EN 301 549, Section 508, ADA, AODA vb.) uygun standart ve hedef seviye (genellikle WCAG 2.1/2.2 AA) belirlendi.", level: "AA" }
+            ]
+          },
+          {
+            id: "1.3",
+            title: "1.3 Erişilebilirlik Testinde Aslında Ne Yapıyoruz? (4 Adımlı Süreç)",
+            wcag: [{ code: "Süreç", name: "4 Adımlı Denetim Metodolojisi", level: "A" }],
+            guideHtml: `
+              <p class="mb-2">Erişilebilirlik testi tahmin yürütme işi değil; belgelenmiş kurallara göre ölçüm yapma ve güvenilir kayıtlar oluşturma sürecidir. Görevimiz 4 net adımdan oluşur:</p>
+              <ol class="list-decimal pl-5 space-y-1.5 text-sm">
+                <li><strong>Standardın ne gerektirdiğini anlamak:</strong> (Örn: "Tüm etkileşimli öğeler klavye ile çalıştırılabilir olmalıdır.")</li>
+                <li><strong>Ürünü incelemek:</strong> Bu gereksinimin üründe karşılanıp karşılanmadığını test etmek.</li>
+                <li><strong>Boşluğu kaydetmek:</strong> Karşılanmıyorsa bunu bir uygunsuzluk (non-conformity) olarak kayıt altına almak.</li>
+                <li><strong>Yapılandırılmış şekilde raporlamak:</strong> Sorunun düzeltilmesini (remediation) destekleyecek netlikte raporlamak.</li>
+              </ol>
+            `,
+            failures: [
+              "Standart kriterini tam anlamadan varsayıma dayalı karar vermek.",
+              "Bulunan sorunu geliştiricinin düzeltebileceği yapılandırılmış formatta kaydetmemek."
+            ],
+            checklist: [
+              { id: "1.3-c1", text: "Test edilen her bileşen için ilgili WCAG kriteri doğrulandı ve bulgular düzeltmeyi destekleyecek yapıda kaydedildi.", level: "A" }
+            ]
+          },
+          {
+            id: "1.4",
+            title: "1.4 Erişilebilirlik Testinin Diğer Test Türlerinden Farkı",
+            wcag: [{ code: "Karşılaştırma", name: "Test Disiplinleri Farkları", level: "A" }],
+            guideHtml: `
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr class="subtle-box">
+                      <th class="p-2.5 border" style="border-color: var(--border-color)">Test Türü</th>
+                      <th class="p-2.5 border" style="border-color: var(--border-color)">Referans Noktası</th>
+                      <th class="p-2.5 border" style="border-color: var(--border-color)">Odak Noktası ve Sınırlılığı</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="p-2.5 border font-bold" style="border-color: var(--border-color)">İşlevsel Test (Functional)</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Kullanıcı hikayeleri, iş kuralları</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Form gönderiliyor mu diye bakar; kör bir kullanıcının ekran okuyucuyla formu tamamlayıp tamamlayamadığını sormaz.</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 border font-bold" style="border-color: var(--border-color)">Kullanılabilirlik Testi (Usability)</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Gerçek kullanıcı geri bildirimi</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Sabit dış kontrol listesi yoktur. Fare kullanıcısı için "kolay" olan bir akış, sesle kontrol kullanıcısı için tamamen kullanılamaz olabilir.</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 border font-bold" style="border-color: var(--border-color)">Arayüz Testi (UI Testing)</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Görsel tasarım / marka kılavuzu</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Düzen, hizalama ve renklere bakar; düğmenin ekran okuyucu için etiketlenip etiketlenmediğini veya kontrast oranını denetlemez.</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 border font-bold" style="border-color: var(--border-color)">Erişilebilirlik Testi</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Dış teknik standartlar (WCAG, EN 301 549)</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Algılanabilirlik, çalıştırılabilirlik, anlaşılabilirlik ve yardımcı teknolojilerle teknik uyumluluğu ölçer.</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 border font-bold" style="border-color: var(--border-color)">Engelli Bireylerle Kullanıcı Testi</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Katılımcı deneyimi</td>
+                      <td class="p-2.5 border" style="border-color: var(--border-color)">Teknik denetimin yerini almaz ama tamamlar; standartların yakalayamadığı gerçek dünya sürtünmelerini ortaya çıkarır.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            `,
+            failures: [
+              "İşlevsel testlerin veya görsel UI testlerinin geçmesini erişilebilirlik uyumluluğu sanmak.",
+              "Teknik erişilebilirlik denetimini engelli kullanıcılarla yapılan deneyim testleriyle karıştırmak."
+            ],
+            checklist: [
+              { id: "1.4-c1", text: "İşlevsel ve görsel testlere ek olarak bağımsız standart tabanlı erişilebilirlik kontrolleri planlandı.", level: "A" }
+            ]
+          },
+          {
+            id: "1.5",
+            title: "1.5 Örnek Senaryo: QA Uzmanı Anna'nın Randevu Sistemi Denetimi",
+            wcag: [{ code: "1.4.1", name: "Rengin Kullanımı", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">QA test uzmanı Anna, web tabanlı bir randevu sisteminin yeni sürümünü test eder. İşlevsel testlerde formlar çalışır, düğmeler yanıt verir ve tarayıcı konsolunda hata görünmez.</p>
+              <p class="mb-2 text-sm">Ancak Anna erişilebilirlik incelemesine geçtiğinde yaklaşımını değiştirir: Yalnızca klavye ile form alanlarında mantıksal sırayla gezinip gezinemediğini, görünür odak göstergesini ve hata mesajlarının ekran okuyucu tarafından algılanıp algılanmadığını kontrol eder.</p>
+              <div class="subtle-box p-3 rounded-lg text-sm">
+                <strong>Tespit Edilen Bulgu:</strong> Hata mesajlarından biri yalnızca kırmızı metinle gösterilmektedir; hata olduğunu belirten bir simge veya metin etiketi yoktur. Bu durum WCAG <strong>1.4.1 Rengin Kullanımı (Seviye A)</strong> kriterini (bilginin algılanması için yalnızca renge güvenilmemesi kuralını) ihlal eder.
+              </div>
+            `,
+            failures: [
+              "Form hatalarını yalnızca kırmızı çerçeve veya kırmızı metinle göstermek."
+            ],
+            checklist: [
+              { id: "1.5-c1", text: "Hata mesajlarının ve durum bildirimlerinin yalnızca renge değil, metin ve simgelere de dayandığı doğrulandı.", level: "A" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-2",
+        number: "Modül 2",
+        title: "Erişilebilirlik Test Planı Oluşturma",
+        summary: "Test planının 3 temel nedeni, denetim kapsamı vs. kapsama alanı (örnekleme), WCAG-EM 5 adımı, araçlar, roller, raporlama yapısı ve kısıtların beyanı.",
+        sections: [
+          {
+            id: "2.1",
+            title: "2.1 Test Planı Neden ve Ne Zaman Oluşturulur?",
+            wcag: [{ code: "WCAG-EM Adım 1", name: "Değerlendirme Kapsamını Tanımlama", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Test planı; kapsamı, metodolojiyi, araçları, rolleri, sınırlamaları ve raporlama formatını tanımlar. Plansız bir test tutarsız ve savunulamaz gözlemlere dönüşür. Erişilebilirlikte test planı 3 nedenle kritiktir:</p>
+              <ol class="list-decimal pl-5 space-y-1.5 text-sm mb-3">
+                <li><strong>Erişilebilirlik öznel değildir:</strong> Dış standartlara (WCAG 2.1/2.2) göre ölçüm yapılır.</li>
+                <li><strong>Erişilebilirlik bir insan hakkıdır:</strong> Eşit katılım ve yasal hesap verebilirlik için titiz ve şeffaf kayıt gerekir.</li>
+                <li><strong>Disiplinler arası iş birliği gerektirir:</strong> Test uzmanları, geliştiriciler, tasarımcılar, ürün sahipleri ve hukuk ekipleri için ortak referans noktasıdır.</li>
+              </ol>
+              <p class="text-sm"><strong>Ne zaman oluşturulur?</strong> İdeal olarak denetim başlamadan önce veya ürünü keşfetme aşamasına paralel olarak hazırlanır; kesinlikle denetim sonuna bırakılmamalıdır.</p>
+            `,
+            failures: [
+              "Test planını denetim bittikten sonra hazırlamak veya hiç oluşturmamak."
+            ],
+            checklist: [
+              { id: "2.1-c1", text: "Denetim başlamadan önce kapsam, metodoloji, standart ve araçları içeren yazılı bir Test Planı oluşturuldu.", level: "A" }
+            ]
+          },
+          {
+            id: "2.2",
+            title: "2.2 Denetim Kapsamını Tanımlama (Kapsam vs. Kapsama Alanı)",
+            wcag: [{ code: "WCAG-EM Adım 1", name: "Kapsam ve Üçüncü Taraf Sorumluluğu", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Kapsam, değerlendirmenin sınırlarını çizer: Hangi ürün türü (web sitesi, iOS/Android uygulama, ödeme akışı, PDF kütüphanesi), hangi sürüm ve nelerin hariç tutulduğu (yönetim panelleri, arşiv içerikler, üçüncü taraf bileşenler) açıkça yazılmalıdır.</p>
+              <div class="subtle-box p-3 rounded-lg mb-3 text-sm">
+                <p class="font-bold">Üçüncü Taraf Bileşenler (Ödeme Ağ Geçidi, Sohbet Widget'ı vb.):</p>
+                <p class="mt-1">Bir bileşeni denetim dışı bırakmak kurumun sorumluluğunu ortadan kaldırmaz. Tedarikçiden <strong>VPAT (Gönüllü Ürün Erişilebilirlik Şablonu)</strong> talep edilmeli, kritik bariyerler belgelenmeli ve kullanıcılara bilinen kısıtlar/alternatif destek kanalları bildirilmelidir.</p>
+              </div>
+              <p class="text-sm"><strong>Kapsam (Scope) vs. Kapsama Alanı / Örnekleme (Coverage) Farkı:</strong></p>
+              <ul class="list-disc pl-5 text-sm mt-1">
+                <li><strong>Kapsam ("Neyi değerlendireceğiz?"):</strong> Örn. "E-ticaret sitesinin ürün arama, ürün detayı ve ödeme alanı."</li>
+                <li><strong>Kapsama Alanı ("Bunun ne kadarını detaylı test edeceğiz?"):</strong> Örn. "Farklı kategorilerden 3 ürün sayfası, sepet sayfası ve biri geçerli biri geçersiz işlemle ödeme akışı."</li>
+              </ul>
+            `,
+            failures: [
+              "Kapsam sınırlarını (tarayıcılar, sürümler, alt alan adları) belirsiz bırakmak.",
+              "Üçüncü taraf ödeme veya sohbet bileşenlerinin erişilebilirlik risklerini ve VPAT durumunu belgelememek."
+            ],
+            checklist: [
+              { id: "2.2-c1", text: "Denetime dahil edilen ve hariç tutulan sayfalar/akışlar gerekçeleriyle netleştirildi.", level: "A" },
+              { id: "2.2-c2", text: "Üçüncü taraf bileşenlerin VPAT/erişilebilirlik durumu ve alternatif destek yöntemleri planlandı.", level: "A" },
+              { id: "2.2-c3", text: "Genel Kapsam (Scope) ile test edilecek Örneklem Kapsama Alanı (Coverage) birbirinden ayrıldı.", level: "A" }
+            ]
+          },
+          {
+            id: "2.3",
+            title: "2.3 Değerlendirme Metodolojisi Seçimi: WCAG-EM'in 5 Adımı",
+            wcag: [{ code: "WCAG-EM", name: "Website Accessibility Conformance Evaluation Methodology", level: "AA" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">W3C WAI tarafından geliştirilen <strong>WCAG-EM</strong>, şeffaf ve tekrarlanabilir denetimler için 5 temel adımdan oluşur:</p>
+              <ol class="list-decimal pl-5 space-y-1 text-sm mb-3">
+                <li><strong>Değerlendirme Kapsamını Tanımlama:</strong> Neyin, hangi koşullarda denetleneceğini belirleme.</li>
+                <li><strong>Ürünü Keşfetme:</strong> Sayfa şablonlarını, içerik türlerini, etkileşim kalıplarını ve dinamik bileşenleri tanıma.</li>
+                <li><strong>Temsili Bir Örneklem Seçme:</strong> Tüm sayfaları test etmek yerine temel yapıları, gezinmeyi ve işlevleri yansıtan örneklem seçme.</li>
+                <li><strong>Örneklemi WCAG'ye Göre Denetleme:</strong> Manuel testler, otomatik taramalar, yardımcı teknoloji ve kod incelemesi.</li>
+                <li><strong>Bulguları Raporlama:</strong> Spesifik WCAG başarı kriterlerine atıfla izlenebilir rapor üretme.</li>
+              </ol>
+              <p class="text-xs text-mut">Not: WCAG-EM standart bir süreç sağlar ancak WCAG başarı kriterlerinin yerini almaz ve tek başına yasal uyumluluğu garanti etmez.</p>
+            `,
+            failures: [
+              "Sadece ana sayfayı test edip farklı şablonları (formlar, tablolar, işlem akışları) örnekleme dahil etmemek."
+            ],
+            checklist: [
+              { id: "2.3-c1", text: "Farklı şablonları ve kritik kullanıcı akışlarını içeren temsili bir örneklem (WCAG-EM Adım 3) seçildi.", level: "AA" }
+            ]
+          },
+          {
+            id: "2.4",
+            title: "2.4 Uygulanabilir Standartları Belirleme ve Çoklu Standartlar",
+            wcag: [{ code: "WCAG 2.1 / 2.2", name: "Standart Sürümü ve Uygunluk Seviyesi", level: "AA" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Test planında standardın adı (WCAG), sürümü (2.0, 2.1 veya 2.2) ve hedeflenen uygunluk seviyesi (A, AA veya AAA) gerekçesiyle açıkça belgelenmelidir. Çoğu ülkede minimum beklenti <strong>WCAG 2.1 Seviye AA</strong>'dır; güncel projelerde <strong>WCAG 2.2 Seviye AA</strong> önerilir.</p>
+              <p class="text-sm"><strong>Çoklu Standartlar:</strong> İndirilebilir PDF belgeleri varsa <strong>PDF/UA (ISO 14289)</strong>; çok uluslu ürünlerde hem <strong>EN 301 549</strong> (AB) hem <strong>Section 508</strong> (ABD) eşleştirmesi planda açıklanmalıdır.</p>
+            `,
+            failures: [
+              "Denetimin WCAG 2.0, 2.1 veya 2.2'nin hangi seviyesine (A/AA/AAA) göre yapıldığını belirtmemek.",
+              "İndirilebilir PDF dosyalarını denetim dışı bırakmak veya PDF/UA kriterlerini tanımlamamak."
+            ],
+            checklist: [
+              { id: "2.4-c1", text: "Hedef WCAG sürümü (2.1/2.2), uygunluk seviyesi (A/AA/AAA) ve varsa PDF/UA gibi ek standartlar gerekçesiyle belgelendi.", level: "AA" }
+            ]
+          },
+          {
+            id: "2.5",
+            title: "2.5 Araçlar ve Yapılandırmaları Listeleme",
+            wcag: [{ code: "Yeniden Üretilebilirlik", name: "Ortam ve Sürüm Belgeleme", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Tek bir araç WCAG'nin tamamını kapsayamaz. Test planında kullanılan tüm kombinasyonlar <strong>tam sürüm numaralarıyla</strong> yazılmalıdır:</p>
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Yardımcı Teknolojiler:</strong> Örn. NVDA 2025.2, JAWS, VoiceOver (macOS/iOS), TalkBack (Android).</li>
+                <li><strong>Tarayıcı ve İşletim Sistemi:</strong> Örn. Firefox 142.0.1, Chrome 139, Windows 11, macOS Sequoia. (Bir ARIA etiketi NVDA+Firefox'ta okunurken NVDA+Chrome'da farklı davranabilir.)</li>
+                <li><strong>Otomatik ve Destekleyici Araçlar:</strong> axe DevTools, Lighthouse, WAVE, renk kontrast analizörleri, erişilebilirlik ağacı denetçileri.</li>
+              </ul>
+            `,
+            failures: [
+              "Hata raporlarında tarayıcı, işletim sistemi veya ekran okuyucu sürümünü belirtmemek."
+            ],
+            checklist: [
+              { id: "2.5-c1", text: "Kullanılan işletim sistemi, tarayıcı, ekran okuyucu ve otomasyon araçlarının tam sürüm bilgileri kaydedildi.", level: "A" }
+            ]
+          },
+          {
+            id: "2.6",
+            title: "2.6 Rol ve Sorumlulukları Tanımlama",
+            wcag: [{ code: "Yönetişim", name: "Çok Disiplinli Ekip Sorumlulukları", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Erişilebilirlik tek bir kişinin tek başına garanti edebileceği bir konu değildir. Planda şu rollerin sorumlulukları tanımlanmalıdır:</p>
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Erişilebilirlik Denetçisi / Lideri:</strong> Planı tasarlar, testleri yürütür ve bulguları standartlara göre belgeler.</li>
+                <li><strong>QA Mühendisleri:</strong> Hataları yeniden üretir, regresyon testlerini ve CI/CD kontrollerini yürütür.</li>
+                <li><strong>Front-end Geliştiriciler:</strong> Anlamsal HTML, ARIA ve klavye etkileşimi düzeltmelerini uygular.</li>
+                <li><strong>UX / UI Tasarımcılar:</strong> Kontrast, odak durumları, başlık hiyerarşisi ve tasarım sistemi güncellemelerini yapar.</li>
+                <li><strong>UX Yazarları / İçerik Tasarımcıları:</strong> Etiketler, talimatlar ve hata mesajlarının anlaşılırlığını sağlar.</li>
+                <li><strong>Ürün Sahibi / Proje Yöneticisi:</strong> Kapsamı onaylar, düzeltmeleri önceliklendirir ve kaynak ayırır.</li>
+                <li><strong>Hukuk / Uyum ve Destek Ekipleri:</strong> Mevzuat uyumunu doğrular ve son kullanıcı destek kanallarını yönetir.</li>
+              </ul>
+            `,
+            failures: [
+              "Bulunan sorunların kimin tarafından önceliklendirileceğini ve çözüleceğini belirlememek."
+            ],
+            checklist: [
+              { id: "2.6-c1", text: "Denetim, düzeltme, onay ve doğrulama süreçlerindeki ekip rolleri ve sorumluları tanımlandı.", level: "A" }
+            ]
+          },
+          {
+            id: "2.7",
+            title: "2.7 Raporlama Yapısını Tanımlama",
+            wcag: [{ code: "Raporlama", name: "Standart Bulgu Alanları", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Her bulgu kaydı ek açıklama gerektirmeden aksiyon alınabilecek şu zorunlu alanları içermelidir: <strong>Benzersiz ID, Kısa Açıklama, WCAG Başarı Kriteri ve Seviyesi, Konum (URL/Ekran), Yeniden Üretme Adımları (Eylem, Beklenen Sonuç, Gerçekleşen Sonuç), Kullanıcı Etkisine Dayalı Önem Derecesi ve Kanıt (ekran görüntüsü, kod parçası, erişilebilirlik ağacı).</strong></p>
+              <p class="text-sm">İsteğe bağlı alanlar: Etkilenen yardımcı teknoloji, etkilenen kullanıcı grubu, çözüm önerisi ve etiketler (Örn: <em>Engellenen işlevsellik, Tasarım sistemi bileşeni, Regresyon, Uyum riski</em>).</p>
+            `,
+            failures: [
+              "Önem derecesini kullanıcı etkisine göre değil, düzeltme kolaylığına göre belirlemek."
+            ],
+            checklist: [
+              { id: "2.7-c1", text: "Rapor formatı ve her bulguda yer alacak zorunlu alanlar (WCAG kriteri, adımlar, beklenen/gerçekleşen sonuç, kanıt) belirlendi.", level: "A" }
+            ]
+          },
+          {
+            id: "2.8",
+            title: "2.8 Sınırlamaları ve Bilinen Kısıtları Beyan Etme",
+            wcag: [{ code: "Şeffaflık", name: "Teknik ve Erişim Kısıtları", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Hiçbir denetim kısıtsız değildir. Sonuçların yanlış yorumlanmasını önlemek için şu kısıtlar beyan edilmelidir:</p>
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Teknik ve Erişim Kısıtları:</strong> Yetki eksikliği, tamamlanmamış geliştirme alanları veya erişilemeyen üçüncü taraf iframe'ler (geçici mi yapısal mı olduğu belirtilmeli).</li>
+                <li><strong>Ürünün Doğasından Kaynaklanan Kısıtlar:</strong> Kullanıcı rolüne, dile veya gerçek zamanlı verilere göre dinamik değişen içerikler.</li>
+                <li><strong>Teknoloji Yığını Kısıtları:</strong> Kullanılan framework veya çalışma ortamının anlamsal yapıyı ya da erişilebilirlik API'lerini sınırladığı durumlar ve kullanılan geçici inceleme yöntemleri.</li>
+              </ul>
+            `,
+            failures: [
+              "Test edilemeyen veya erişilemeyen modülleri test edilmiş gibi göstermek ya da neden test edilemediğini açıklamamak."
+            ],
+            checklist: [
+              { id: "2.8-c1", text: "Erişim kısıtları, dinamik içerik varsayımları ve teknoloji yığını sınırlamaları şeffaf biçimde belgelendi.", level: "A" }
+            ]
+          },
+          {
+            id: "2.9",
+            title: "2.9 Test Planını Sonlandırma, Sürüm Kontrolü ve Onaylama",
+            wcag: [{ code: "Sürüm Kontrolü", name: "Plan Onayı ve İzlenebilirlik", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Test planında <strong>Zorunlu Bölümler</strong> (Kapsam, Standartlar, Metodoloji, Araçlar/Yapılandırmalar, Raporlama Formatı, Kısıtlar) mutlaka bulunmalıdır. Kişiler (personalar), zaman çizelgesi ve denetim sonrası doğrulama adımları isteğe bağlıdır.</p>
+              <p class="text-sm">Plan üzerinde belge sürümü, tarih, yazarlar ve onaylayanları içeren basit bir sürüm tablosu tutulmalı; yürütme başlamadan önce ilgili paydaşların onayı alınmalıdır.</p>
+            `,
+            failures: [
+              "Denetim sırasında kapsam veya araç değişikliklerini plan sürümüne işlememek."
+            ],
+            checklist: [
+              { id: "2.9-c1", text: "Test planı sürüm numarasıyla kayıt altına alındı ve ilgili paydaşlar tarafından onaylandı.", level: "A" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-3",
+        number: "Modül 3",
+        title: "Etkileşim Erişilebilirliği Testi",
+        summary: "Yalnızca klavye ile gezinme, atlama bağlantıları, hover/focus içerikleri, odak göstergeleri, OS ayarları (Windows/macOS/iOS/Android), Zoom/Reflow, metin aralığı, yönelim, zamanlama ve sürükleme alternatifleri.",
+        sections: [
+          {
+            id: "3.1",
+            title: "3.1 Yalnızca Klavye ile Gezinme, Atlama Bağlantıları ve Odak Göstergeleri",
+            wcag: [
+              { code: "2.1.1", name: "Klavye", level: "A" },
+              { code: "2.1.2", name: "Klavye Tuzağı Yok", level: "A" },
+              { code: "2.4.1", name: "Blokları Atlama", level: "A" },
+              { code: "2.4.3", name: "Odak Sırası", level: "A" },
+              { code: "2.4.7", name: "Odak Görünür", level: "AA" },
+              { code: "2.4.13", name: "Odak Görünümü (WCAG 2.2)", level: "AAA" },
+              { code: "1.4.13", name: "Üzerine Gelme veya Odaklanma ile İçerik", level: "AA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm"><strong>Ortam Hazırlığı:</strong> Ekran okuyucuları kapatın (özel olarak test etmiyorsanız klavye davranışını değiştirirler), tarayıcı yakınlaştırmasını %100 yapın, önbelleği temizleyin ve imleci adres çubuğuna koyup <code>Tab</code> tuşuna basarak sayfaya girin. Test boyunca <strong>fareye kesinlikle dokunmayın</strong>.</p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-3 text-xs">
+                <div class="subtle-box p-3 rounded-lg">
+                  <p class="font-bold mb-1">Evrensel & Bileşen Klavye Komutları:</p>
+                  <ul class="list-disc pl-4 space-y-1">
+                    <li><code>Tab / Shift+Tab</code>: Etkileşimli öğeler arasında ileri/geri geçiş</li>
+                    <li><code>Enter</code>: Bağlantıları ve gönder düğmelerini etkinleştirme</li>
+                    <li><code>Space (Boşluk)</code>: Düğmeleri tetikleme, onay kutularını değiştirme</li>
+                    <li><code>Escape (Esc)</code>: Modal pencereleri, menüleri ve ipuçlarını kapatma</li>
+                    <li><code>Ok Tuşları</code>: Menü öğeleri, radyo grupları, sekmeler, tarih seçiciler</li>
+                    <li><code>Home / End</code>: Liste veya menünün ilk/son öğesine atlama</li>
+                    <li><code>Alt + Aşağı Ok</code>: Açılır listeleri (select) açma</li>
+                  </ul>
+                </div>
+                <div class="subtle-box p-3 rounded-lg">
+                  <p class="font-bold mb-1">Kritik Bileşen Beklentileri:</p>
+                  <ul class="list-disc pl-4 space-y-1">
+                    <li><strong>Açılır Menüler:</strong> Yalnızca hover ile açılmamalı; Enter/Space ile açılmalı, ok tuşlarıyla gezilmeli, Esc ile kapanıp odağı tetikleyiciye döndürmelidir.</li>
+                    <li><strong>Modal Pencereler:</strong> Açılınca odak içeri girmeli, <code>Tab/Shift+Tab</code> modal içinde hapsedilmeli (arka plana kaçmamalı), Esc ile kapanıp odak tetikleyiciye dönmelidir.</li>
+                    <li><strong>Üzerine Gelme/Odak İçeriği (1.4.13):</strong> İpuçları (tooltip) fare/odak hareket etmeden <code>Esc</code> ile <em>Kapatılabilir</em>, imleç üzerine götürülünce <em>Üzerine Gelinebilir</em> ve kullanıcı kapatana kadar <em>Kalıcı</em> olmalıdır.</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-xs font-bold mb-1">Doğru Atlama Bağlantısı (Skip Link - 2.4.1) ve :focus-visible Örneği:</p>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>&lt;a href="#main-content" class="skip-link"&gt;Ana içeriğe atla&lt;/a&gt;
+&lt;main id="main-content" tabindex="-1"&gt;
+  &lt;!-- Ana sayfa içeriği --&gt;
+&lt;/main&gt;
+
+/* Odak Göstergesi (2.4.7 AA &amp; 2.4.13 AAA: en az 3:1 kontrast, 2px kalınlık) */
+:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}</code></pre>
+            `,
+            failures: [
+              "CSS'te global olarak outline: none kullanarak klavye odak göstergesini yok etmek.",
+              "Yalnızca fare ile üzerine gelindiğinde (hover) açılan ve klavye ile erişilemeyen alt menüler.",
+              "Modal pencere açıkken Tab tuşuyla arka plandaki sayfa öğelerine odaklanılabilmesi veya odak tuzağı oluşması.",
+              "Atlama bağlantısının (skip link) odaklandığında görünür olmaması veya hedefe odağı taşımaması.",
+              "Tooltip/popover içeriklerinin Esc ile kapatılamaması veya imleç üzerine gelince kaybolması."
+            ],
+            checklist: [
+              { id: "3.1-c1", text: "Tüm etkileşimli öğeler (menüler, formlar, özel bileşenler) yalnızca klavye ile çalıştırılabiliyor (2.1.1).", level: "A" },
+              { id: "3.1-c2", text: "Hiçbir bileşende klavye tuzağı yok; modal ve bileşenlerden Tab veya Esc ile çıkılabiliyor (2.1.2).", level: "A" },
+              { id: "3.1-c3", text: "Sayfa başındaki 'Ana içeriğe atla' (Skip Link) odaklandığında görünüyor ve odağı ana içeriğe taşıyor (2.4.1).", level: "A" },
+              { id: "3.1-c4", text: "Klavye odak sırası sayfanın görsel ve mantıksal akışıyla uyumlu (2.4.3).", level: "A" },
+              { id: "3.1-c5", text: "Her etkileşimli öğede açıkça görünür odak göstergesi var; en az 2px kalınlık ve 3:1 kontrast sağlıyor (2.4.7 / 2.4.13).", level: "AA" },
+              { id: "3.1-c6", text: "Hover veya odakla açılan ipuçları/popover'lar Esc ile kapatılabiliyor, üzerine gelinebiliyor ve kalıcı duruyor (1.4.13).", level: "AA" }
+            ]
+          },
+          {
+            id: "3.2",
+            title: "3.2 İşletim Sistemi (OS) Erişilebilirlik Ayarları Testi",
+            wcag: [
+              { code: "1.4.3 / 1.4.11", name: "Kontrast ve Zorunlu Renkler", level: "AA" },
+              { code: "2.3.3", name: "Etkileşimlerden Kaynaklanan Animasyon", level: "AAA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Test öncesinde varsayılan görünümlerin, renk tanımlarının ve animasyon envanterinin temel (baseline) ekran görüntülerini alın. Ardından platform bazlı sistem ayarlarını etkinleştirip arayüzü test edin:</p>
+              <ul class="list-disc pl-5 space-y-1.5 text-sm mb-3">
+                <li><strong>Windows (Alt + Shift + Print Screen):</strong> <em>Yüksek Kontrast Modu / Contrast Themes</em> (koyu ve açık temalar denenmeli), <em>Metin Ölçekleme</em>, <em>Animasyonları Azalt</em> (<code>prefers-reduced-motion</code>), <em>Saydamlık Efektleri</em> ve <em>Renk Filtreleri (Gri Tonlama)</em>.</li>
+                <li><strong>macOS ve iOS:</strong> <em>Kontrastı Artır</em>, <em>Saydamlığı Azalt</em>, <em>Hareketi Azalt</em>, <em>Kalın Metin ve Daha Büyük Metin (Dynamic Type)</em>, <em>Düğme Şekilleri</em>.</li>
+                <li><strong>Android:</strong> <em>Yüksek Kontrastlı Metin</em>, <em>Animasyonları Kaldır</em>, <em>Renk Düzeltme</em>, <em>Yazı Tipi ve Ekran Boyutu</em>, <em>Koyu Tema</em>.</li>
+              </ul>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>/* Windows Zorunlu Renkler (Forced Colors) Uyumluluk Örneği */
+@media (forced-colors: active) {
+  .custom-button {
+    forced-color-adjust: none;
+    background-color: ButtonFace;
+    color: ButtonText;
+    border: 1px solid ButtonText;
+  }
+}</code></pre>
+            `,
+            failures: [
+              "Windows Yüksek Kontrast modunda özel düğme kenarlıklarının, odak halkalarının veya SVG ikonların kaybolması.",
+              "Sistemde 'Hareketi Azalt' (prefers-reduced-motion) açıkken paralaks, kaydırma veya otomatik oynayan animasyonların sürmesi.",
+              "Sistem metin ölçekleme ayarında metinlerin kesilmesi veya üst üste binmesi."
+            ],
+            checklist: [
+              { id: "3.2-c1", text: "Windows Yüksek Kontrast / Forced Colors modunda tüm metinler, form çerçeveleri, odak göstergeleri ve ikonlar görünür kalıyor.", level: "AA" },
+              { id: "3.2-c2", text: "Sistem seviyesinde 'Hareketi/Animasyonları Azalt' (prefers-reduced-motion) etkinleştirildiğinde gereksiz hareketler duruyor (2.3.3).", level: "AAA" },
+              { id: "3.2-c3", text: "OS metin büyütme (Dynamic Type / Metin Ölçekleme) ve koyu tema ayarlarında düzen bozulmuyor.", level: "AA" }
+            ]
+          },
+          {
+            id: "3.3",
+            title: "3.3 Yakınlaştırma (Zoom) ve Yeniden Akış (Reflow)",
+            wcag: [
+              { code: "1.4.4", name: "Metni Yeniden Boyutlandırma", level: "AA" },
+              { code: "1.4.10", name: "Yeniden Akış (Reflow)", level: "AA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">İki kritik test uygulanmalıdır:</p>
+              <ol class="list-decimal pl-5 space-y-1.5 text-sm">
+                <li><strong>%200 Yakınlaştırma (1.4.4 - Seviye AA):</strong> 1280px masaüstü görünümünde tarayıcıyı <code>Ctrl/Cmd +</code> ile %200 yakınlaştırın. İçerik veya işlev kaybı, kırpılma ya da üst üste binme olmamalıdır.</li>
+                <li><strong>320px Genişlikte %400 Yeniden Akış (1.4.10 - Seviye AA):</strong> DevTools'da ekran genişliğini <strong>320 CSS pikseline</strong> ayarlayın (veya 1280px ekranda %400 zoom yapın). Büyük veri tabloları ve haritalar gibi zorunlu istisnalar dışında <strong>yatay kaydırma (iki boyutlu kaydırma) olmamalıdır</strong>.</li>
+              </ol>
+            `,
+            failures: [
+              "Sabit piksel genişlikli (fixed-width) kapsayıcılar nedeniyle 320px genişlikte yatay kaydırma çubuğu çıkması.",
+              "Yakınlaştırma yapıldığında menülerin, modal pencerelerin veya düğmelerin ekran dışına taşarak erişilemez hale gelmesi."
+            ],
+            checklist: [
+              { id: "3.3-c1", text: "%200 tarayıcı yakınlaştırmasında hiçbir metin kesilmiyor, örtüşmüyor ve tüm işlevler çalışıyor (1.4.4).", level: "AA" },
+              { id: "3.3-c2", text: "320 CSS piksel genişlikte (veya %400 yakınlaştırmada) içerik tek sütuna akıyor ve yatay kaydırma gerekmiyor (1.4.10).", level: "AA" }
+            ]
+          },
+          {
+            id: "3.4",
+            title: "3.4 Özel Metin Aralığı Desteği (WCAG 1.4.12)",
+            wcag: [{ code: "1.4.12", name: "Metin Aralığı", level: "AA" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Disleksi veya az görme sorunu yaşayan kullanıcılar özel stil sayfalarıyla metin aralıklarını artırır. Aşağıdaki minimum değerler uygulandığında hiçbir içerik veya işlev kaybı yaşanmamalıdır:</p>
+              <ul class="list-disc pl-5 text-sm mb-2">
+                <li><strong>Satır yüksekliği (line-height):</strong> Yazı tipi boyutunun en az <strong>1.5 katı</strong></li>
+                <li><strong>Paragraf aralığı:</strong> Yazı tipi boyutunun en az <strong>2 katı</strong></li>
+                <li><strong>Harf aralığı (letter-spacing):</strong> Yazı tipi boyutunun en az <strong>0.12 katı</strong></li>
+                <li><strong>Kelime aralığı (word-spacing):</strong> Yazı tipi boyutunun en az <strong>0.16 katı</strong></li>
+              </ul>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>/* DevTools veya Stylus ile uygulanacak test CSS kuralı */
+body * {
+  line-height: 1.5 !important;
+  letter-spacing: 0.12em !important;
+  word-spacing: 0.16em !important;
+  margin-bottom: 2em !important;
+}</code></pre>
+            `,
+            failures: [
+              "Sabit yükseklik (fixed height) ve overflow: hidden kullanılan kartlarda veya düğmelerde metnin kesilmesi."
+            ],
+            checklist: [
+              { id: "3.4-c1", text: "Satır (1.5x), paragraf (2x), harf (0.12em) ve kelime (0.16em) aralıkları artırıldığında metinler kesilmiyor veya üst üste binmiyor (1.4.12).", level: "AA" }
+            ]
+          },
+          {
+            id: "3.5",
+            title: "3.5 Cihaz Yönelimi Değişiklikleri (Dikey / Yatay)",
+            wcag: [{ code: "1.3.4", name: "Yönelim (Orientation)", level: "AA" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Tekerlekli sandalyeye monte edilmiş tablet kullanan veya ekran büyütecini yalnızca yatay modda kullanabilen bireyler için içerik tek bir ekran yönüne kilitlenmemelidir (piyano uygulaması veya sanal gerçeklik gibi temel istisnalar hariç).</p>
+            `,
+            failures: [
+              "Kullanıcıya 'Devam etmek için lütfen cihazınızı döndürün' uyarısı gösterip erişimi engellemek.",
+              "Yatay veya dikey moda geçildiğinde menülerin ya da modal pencerelerin ekran dışında kalması."
+            ],
+            checklist: [
+              { id: "3.5-c1", text: "Uygulama hem dikey (portrait) hem yatay (landscape) ekran yönelimlerinde kısıtlama ve düzen bozulması olmadan çalışıyor (1.3.4).", level: "AA" }
+            ]
+          },
+          {
+            id: "3.6",
+            title: "3.6 Zamanlama ve Oturum Yönetimi",
+            wcag: [
+              { code: "2.2.1", name: "Ayarlanabilir Zamanlama", level: "A" },
+              { code: "2.2.3", name: "Zamanlama Yok", level: "AAA" },
+              { code: "2.2.4", name: "Kesintiler", level: "AAA" },
+              { code: "2.2.5", name: "Yeniden Kimlik Doğrulama", level: "AAA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Bilişsel engelli veya ekran okuyucu kullanan bireyler formları tamamlamak için daha fazla zamana ihtiyaç duyar:</p>
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Ayarlanabilir Zamanlama (2.2.1 - A):</strong> Zaman sınırı varsa kullanıcı bunu kapatabilmeli, varsayılan sürenin en az <strong>10 katına</strong> çıkarabilmeli veya süre dolmadan uyarı ile uzatabilmelidir.</li>
+                <li><strong>Kesintiler (2.2.4 - AAA):</strong> Otomatik açılan sohbet botları, bildirimler veya banner'lar kullanıcı odağını çalmamalı ve ertelenebilmelidir.</li>
+                <li><strong>Yeniden Kimlik Doğrulama (2.2.5 - AAA):</strong> Oturum zaman aşımına uğrayıp tekrar giriş yapıldığında kullanıcının önceden girdiği form verileri kaybolmamalıdır.</li>
+              </ul>
+            `,
+            failures: [
+              "Oturumun uyarı vermeden veya klavye ile uzatma seçeneği sunmadan sonlanması.",
+              "Tekrar giriş yapıldıktan sonra kullanıcının doldurduğu form verilerinin sıfırlanması."
+            ],
+            checklist: [
+              { id: "3.6-c1", text: "Zaman sınırı olan işlemlerde süreyi kapatma, 10 katına uzatma veya erişilebilir bir uyarı ile süre ekleme imkanı var (2.2.1).", level: "A" },
+              { id: "3.6-c2", text: "Otomatik açılan bildirimler/sohbet pencereleri klavye odağını çalmıyor ve ekran okuyucuyu kesintiye uğratmıyor (2.2.4).", level: "AAA" },
+              { id: "3.6-c3", text: "Oturum zaman aşımı sonrası yeniden kimlik doğrulama yapıldığında kullanıcının girdiği veriler korunuyor (2.2.5).", level: "AAA" }
+            ]
+          },
+          {
+            id: "3.7",
+            title: "3.7 Etkileşim Esnekliği ve Sürükleme Alternatifleri",
+            wcag: [
+              { code: "2.5.7", name: "Sürükleme Hareketleri (WCAG 2.2)", level: "AA" },
+              { code: "2.5.6", name: "Eşzamanlı Giriş Mekanizmaları", level: "AAA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm"><strong>Sürükleme Hareketleri (2.5.7 - Seviye AA):</strong> Sürükle-bırak listeleri, kaydırıcılar (sliders), karuseller veya haritalar gibi sürükleme gerektiren her işlev için tek tıklama/dokunma veya klavye alternatifi (örn. "Yukarı taşı / Aşağı taşı" düğmeleri) sağlanmalıdır.</p>
+              <p class="text-sm"><strong>Eşzamanlı Giriş (2.5.6 - Seviye AAA):</strong> Kullanıcı bir işleme dokunmatik ekranla başlayıp klavye veya fare ile veri kaybı olmadan devam edebilmelidir.</p>
+            `,
+            failures: [
+              "Sürükle-bırak listelerinde veya kaydırıcılarda tıklanabilir düğme/klavye alternatifi bulunmaması.",
+              "Dokunmatik giriş algılandığında klavye olaylarının devre dışı kalması."
+            ],
+            checklist: [
+              { id: "3.7-c1", text: "Sürükle-bırak veya kaydırma gerektiren tüm bileşenler tek tıklama/dokunma düğmeleri veya klavye ile de çalıştırılabiliyor (2.5.7).", level: "AA" },
+              { id: "3.7-c2", text: "Fare, dokunmatik, klavye ve sesli giriş yöntemleri arasında geçiş yapıldığında durum ve odak korunuyor (2.5.6).", level: "AAA" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-4",
+        number: "Modül 4",
+        title: "İçerik Erişilebilirliği Testi",
+        summary: "Başlık hiyerarşisi, UI tutarlılığı, okuma sırası, konum göstergeleri, çoklu erişim yolları, bağlantı netliği, multimedya, renk kontrastı, görsel sunum, duyusal özellikler, alt metin, dil ve okunabilirlik.",
+        sections: [
+          {
+            id: "4.1",
+            title: "4.1 Başlık Yapısı ve Anlamsal Hiyerarşi (Headings & Landmarks)",
+            wcag: [
+              { code: "1.3.1", name: "Bilgi ve İlişkiler", level: "A" },
+              { code: "2.4.6", name: "Başlıklar ve Etiketler", level: "AA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Başlıklar (<code>&lt;h1&gt;</code>–<code>&lt;h6&gt;</code>) görsel biçimlendirme aracı değil, sayfanın anlamsal taslağıdır. Ekran okuyucu kullanıcıları <code>H</code> veya <code>1-6</code> tuşlarıyla başlıklar arasında atlar. ARIA Landmark bölgeleri (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>) ile birlikte kullanılmalıdır.</p>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>// Konsolda başlık hiyerarşisini çıkarma kodu:
+document.querySelectorAll('h1, h2, h3, h4, h5, h6').forEach(h => {
+  console.log(\`\${h.tagName}: \${h.textContent.trim()}\`);
+});</code></pre>
+            `,
+            failures: [
+              "Görsel olarak başlık gibi görünen metinleri <h1>-<h6> yerine <div class='heading'> veya <strong> ile kodlamak.",
+              "Başlık seviyelerini atlamak (örneğin <h2>'den doğrudan <h4>'e geçmek).",
+              "Fiyat bilgisi gibi (<h3>$19.99</h3>) yapısal olmayan içerikleri başlık etiketiyle işaretlemek."
+            ],
+            checklist: [
+              { id: "4.1-c1", text: "Görsel olarak başlık niteliğindeki tüm metinler anlamsal <h1>-<h6> etiketleriyle kodlanmış ve seviye atlamadan hiyerarşik ilerliyor (1.3.1).", level: "A" },
+              { id: "4.1-c2", text: "Sayfada <main>, <nav>, <header>, <footer> landmark bölgeleri doğru ve etiketli olarak tanımlanmış (1.3.1).", level: "A" }
+            ]
+          },
+          {
+            id: "4.2",
+            title: "4.2 Kullanıcı Arayüzü Tutarlılığı ve Öngörülebilir Davranış",
+            wcag: [
+              { code: "3.2.1", name: "Odaklanmada (On Focus)", level: "A" },
+              { code: "3.2.2", name: "Girişte (On Input)", level: "A" },
+              { code: "3.2.3", name: "Tutarlı Gezinme", level: "AA" },
+              { code: "3.2.4", name: "Tutarlı Tanımlama", level: "AA" }
+            ],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Odaklanmada (3.2.1 - A):</strong> Bir öğeye odaklanmak (Tab ile gelmek) beklenmedik bağlam değişikliği (sayfa yenileme, modal açma, form gönderme) tetiklememelidir.</li>
+                <li><strong>Girişte (3.2.2 - A):</strong> Açılır listeden seçim yapmak veya onay kutusunu işaretlemek kullanıcı önceden bilgilendirilmeden sayfayı yönlendirmemeli veya formu göndermemelidir.</li>
+                <li><strong>Tutarlı Gezinme & Tanımlama (3.2.3 & 3.2.4 - AA):</strong> Tekrarlanan menüler tüm sayfalarda aynı sırada olmalı; aynı işleve sahip bileşenler (örn. "Ara", "Gönder") her yerde aynı etiket ve simgeyle tanımlanmalıdır.</li>
+              </ul>
+            `,
+            failures: [
+              "Açılır listeden (select) bir seçenek seçildiğinde sayfanın otomatik olarak yönlendirilmesi veya formun gönderilmesi.",
+              "Aynı işlevi gören arama kutusunun bir sayfada 'Ara', diğerinde 'Bul' olarak etiketlenmesi."
+            ],
+            checklist: [
+              { id: "4.2-c1", text: "Öğelere odaklanmak (3.2.1) veya form alanlarında değer değiştirmek (3.2.2) beklenmedik sayfa/bağlam değişikliği yaratmıyor.", level: "A" },
+              { id: "4.2-c2", text: "Gezinme menüleri ve aynı işleve sahip bileşenler tüm sayfalarda tutarlı sıra ve etiketlerle sunuluyor (3.2.3 / 3.2.4).", level: "AA" }
+            ]
+          },
+          {
+            id: "4.3",
+            title: "4.3 Okuma Sırası ve Anlamlı Dizi",
+            wcag: [
+              { code: "1.3.2", name: "Anlamlı Dizi (Meaningful Sequence)", level: "A" },
+              { code: "2.4.3", name: "Odak Sırası", level: "A" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Görsel düzen ile kod (DOM) sırası eşleşmelidir. CSS <code>flex-direction: row-reverse</code>, <code>order: -1</code>, <code>display: grid</code> yeniden sıralamaları veya <code>position: absolute</code> kullanımı görsel sırayı değiştirirken ekran okuyucunun DOM sırasını bozabilir.</p>
+            `,
+            failures: [
+              "CSS order veya position: absolute ile görsel olarak üste alınan bir düğmenin DOM'da en sonda yer alması.",
+              "Kartların ekran okuyucu tarafından satır satır yerine mantıksız sütun parçaları halinde okunması."
+            ],
+            checklist: [
+              { id: "4.3-c1", text: "DOM okuma sırası ve klavye sekme sırası sayfanın görsel ve mantıksal akışıyla birebir örtüşüyor (1.3.2).", level: "A" }
+            ]
+          },
+          {
+            id: "4.4",
+            title: "4.4 Konum Göstergeleri (Breadcrumb & aria-current)",
+            wcag: [{ code: "2.4.8", name: "Konum (Location)", level: "AAA" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Çok sayfalı yapılarda kullanıcının nerede olduğunu bilmesi için sayfa <code>&lt;title&gt;</code> etiketi benzersiz olmalı, içerik haritası (breadcrumb) ve aktif menü öğeleri <code>aria-current="page"</code> ile işaretlenmelidir.</p>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>&lt;nav aria-label="İçerik Haritası"&gt;
+  &lt;ol&gt;
+    &lt;li&gt;&lt;a href="/"&gt;Ana Sayfa&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/urunler"&gt;Ürünler&lt;/a&gt;&lt;/li&gt;
+    &lt;li aria-current="page"&gt;Kameralar&lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/nav&gt;</code></pre>
+            `,
+            failures: [
+              "Aktif sekme veya menü öğesinin yalnızca renkle belirtilip aria-current veya aria-selected ile işaretlenmemesi."
+            ],
+            checklist: [
+              { id: "4.4-c1", text: "İçerik haritası (breadcrumb), aktif menüler ve sekmeler aria-current='page' veya aria-selected ile programatik olarak belirtilmiş (2.4.8).", level: "AAA" }
+            ]
+          },
+          {
+            id: "4.5",
+            title: "4.5 İçeriğe Erişmenin Çoklu Yolları",
+            wcag: [{ code: "2.4.5", name: "Çoklu Yollar (Multiple Ways)", level: "AA" }],
+            guideHtml: `
+              <p class="text-sm">Çok adımlı bir ödeme süreci gibi doğrusal süreçler hariç, bir web sitesindeki sayfalara ulaşmak için en az iki farklı mekanizma sunulmalıdır: <strong>Gezinme menüsü, site içi arama, site haritası, içindekiler tablosu veya ilgili sayfalar listesi</strong>.</p>
+            `,
+            failures: [
+              "Sitede yalnızca ana menünün bulunması; site içi arama, site haritası veya ilgili bağlantılar gibi ikinci bir erişim yolunun olmaması."
+            ],
+            checklist: [
+              { id: "4.5-c1", text: "Doğrusal süreç adımları dışındaki sayfalara ulaşmak için en az iki farklı erişim mekanizması (menü + arama/site haritası) mevcut (2.4.5).", level: "AA" }
+            ]
+          },
+          {
+            id: "4.6",
+            title: "4.6 Bağlantı Amacı ve Bağlam Netliği",
+            wcag: [
+              { code: "2.4.4", name: "Bağlantı Amacı (Bağlam İçinde)", level: "A" },
+              { code: "2.4.9", name: "Bağlantı Amacı (Yalnızca Bağlantı)", level: "AAA" }
+            ],
+            guideHtml: `
+              <p class="text-sm">"Buraya tıklayın", "Devamını oku", "Daha fazla" gibi belirsiz bağlantı metinleri ekran okuyucuların bağlantı listesinde (NVDA: <code>Insert + F7</code>) bağlamsız ve anlamsız görünür. Bağlantı metni tek başına hedefini açıklamalıdır (Örn. <em>"Üç aylık raporu indir (PDF)"</em>).</p>
+            `,
+            failures: [
+              "Aynı sayfada farklı hedeflere giden birden fazla 'Detayları Gör' veya 'Devamını Oku' bağlantısının ayırt edici etiketi olmaması.",
+              "Yalnızca simgeden (ikon) oluşan bağlantılarda aria-label bulunmaması."
+            ],
+            checklist: [
+              { id: "4.6-c1", text: "Tüm bağlantıların amacı bağlantı metninden veya yakın programatik bağlamından açıkça anlaşılıyor (2.4.4).", level: "A" },
+              { id: "4.6-c2", text: "Bağlantı metinleri tek başına okunduğunda da hedefini net biçimde tanımlıyor; 'Buraya tıklayın' gibi belirsiz ifadeler yok (2.4.9).", level: "AAA" }
+            ]
+          },
+          {
+            id: "4.7",
+            title: "4.7 Erişilebilir Multimedya ve Nöbet Güvenliği",
+            wcag: [
+              { code: "1.2.1–1.2.9", name: "Altyazı, Sesli Betimleme, Transkript", level: "A" },
+              { code: "1.4.2", name: "Ses Kontrolü (3 Saniye Kuralı)", level: "A" },
+              { code: "1.4.7", name: "Düşük veya Arka Plan Sesi Yok (20dB)", level: "AAA" },
+              { code: "2.2.2", name: "Duraklat, Durdur, Gizle", level: "A" },
+              { code: "2.3.1", name: "Üç Flaş veya Altı Eşiği", level: "A" }
+            ],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Altyazılar (Captions):</strong> Tüm videolarda senkronize, konuşmacı değişikliklerini ve önemli sesleri içeren doğru altyazılar olmalıdır.</li>
+                <li><strong>Sesli Betimleme (Audio Description):</strong> Görme engelliler için videodaki önemli görsel eylemleri ve ekrandaki metinleri anlatan sesli betimleme sunulmalıdır.</li>
+                <li><strong>Transkriptler:</strong> Sadece ses içeren podcast vb. içeriklerin tam metin dökümü sağlanmalıdır.</li>
+                <li><strong>Arka Plan Sesi (1.4.7 - AAA):</strong> Önceden kaydedilmiş konuşma içeriklerinde arka plan müziği/sesi ön plandaki konuşmadan en az <strong>20 desibel (dB) daha düşük</strong> olmalı veya kapatılabilmelidir.</li>
+                <li><strong>Otomatik Oynatma (1.4.2 - A):</strong> 3 saniyeden uzun otomatik çalan sesler için klavye ile erişilebilir durdurma veya ses kontrolü zorunludur.</li>
+                <li><strong>Flaş ve Nöbet Güvenliği (2.3.1 - A):</strong> Fotosensitif epilepsi nöbetlerini önlemek için herhangi bir 1 saniyelik sürede <strong>en fazla 3 flaş</strong> bulunmalıdır (PEAT aracı ile doğrulanabilir).</li>
+              </ul>
+            `,
+            failures: [
+              "Otomatik altyazıların düzeltilmemiş hatalar içermesi veya konuşmacı ayrımı yapmaması.",
+              "Medya oynatıcı kontrollerinin klavye ile kullanılamaması veya durumlarının (oynatılıyor/duraklatıldı) ekran okuyucuya iletilmemesi.",
+              "Saniyede 3'ten fazla yanıp sönen animasyon/video (kritik sağlık riski)."
+            ],
+            checklist: [
+              { id: "4.7-c1", text: "Videolarda senkronize ve doğru altyazılar, önemli görsel içerikler için sesli betimleme ve ses kayıtları için tam transkript mevcut (1.2.x).", level: "A" },
+              { id: "4.7-c2", text: "Otomatik başlayan sesler (3 sn üzeri) ve hareketli içerikler klavye ile durdurulabiliyor (1.4.2 / 2.2.2).", level: "A" },
+              { id: "4.7-c3", text: "Hiçbir görsel öğe veya video saniyede 3 kezden fazla yanıp sönmüyor (2.3.1 - Nöbet Güvenliği).", level: "A" }
+            ]
+          },
+          {
+            id: "4.8",
+            title: "4.8 Renk Kullanımı ve Kontrast Oranları",
+            wcag: [
+              { code: "1.4.1", name: "Rengin Kullanımı", level: "A" },
+              { code: "1.4.3", name: "Kontrast (Minimum)", level: "AA" },
+              { code: "1.4.11", name: "Metin Dışı Kontrast", level: "AA" },
+              { code: "1.4.6", name: "Kontrast (Gelişmiş)", level: "AAA" }
+            ],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Rengin Kullanımı (1.4.1 - A):</strong> Bilgi (zorunlu alan *, hata durumu, grafik serileri, metin içi bağlantılar) yalnızca renkle iletilmemeli; simge, desen, alt çizgi veya metinle desteklenmelidir. (Gri tonlama filtresi ile test edin.)</li>
+                <li><strong>Minimum Metin Kontrastı (1.4.3 - AA):</strong> Normal boyutlu metinler için en az <strong>4.5:1</strong>, büyük metinler (18pt normal veya 14pt kalın) için en az <strong>3:1</strong> kontrast oranı sağlanmalıdır.</li>
+                <li><strong>Metin Dışı Kontrast (1.4.11 - AA):</strong> Form çerçeveleri, düğme sınırları, grafik öğeleri ve odak göstergeleri bitişik renklerle en az <strong>3:1</strong> kontrasta sahip olmalıdır.</li>
+                <li><strong>Gelişmiş Kontrast (1.4.6 - AAA):</strong> Normal metin için <strong>7:1</strong>, büyük metin için <strong>4.5:1</strong>.</li>
+              </ul>
+            `,
+            failures: [
+              "Çok açık gri yer tutucu (placeholder) metinlerin 4.5:1 kontrastı sağlamaması.",
+              "Metin içi bağlantıların alt çizgisi olmadan yalnızca renkle ayırt edilmesi.",
+              "Gradyan veya görsel üzerindeki metinlerin en düşük kontrast noktasında okunamaz hale gelmesi."
+            ],
+            checklist: [
+              { id: "4.8-c1", text: "Gri tonlama testinde tüm hata mesajları, durum göstergeleri, bağlantılar ve grafikler renk dışında ek ipuçlarıyla anlaşılıyor (1.4.1).", level: "A" },
+              { id: "4.8-c2", text: "Normal metinler en az 4.5:1, büyük metinler (18pt / 14pt bold) en az 3:1 kontrast oranını tüm durumlarda (hover/focus) sağlıyor (1.4.3).", level: "AA" },
+              { id: "4.8-c3", text: "Form giriş sınırları, ikonlar, grafik öğeleri ve odak halkaları bitişik renklerle en az 3:1 kontrasta sahip (1.4.11).", level: "AA" }
+            ]
+          },
+          {
+            id: "4.9",
+            title: "4.9 Görsel Sunum (WCAG 1.4.8)",
+            wcag: [{ code: "1.4.8", name: "Görsel Sunum", level: "AAA" }],
+            guideHtml: `
+              <p class="text-sm">Kullanıcılar ön/arka plan renklerini seçebilmeli, metin satır genişliği <strong>en fazla 80 karakter</strong> olmalı, paragraflar <strong>iki yana yaslanmamalı (justified olmamalı)</strong>, satır aralığı en az 1.5x ve paragraf aralığı bunun en az 1.5 katı (2.25em) olmalıdır.</p>
+            `,
+            failures: [
+              "Uzun paragraflarda düzensiz boşluk nehirleri oluşturan iki yana yaslı (text-align: justify) hizalama kullanmak."
+            ],
+            checklist: [
+              { id: "4.9-c1", text: "Metinler iki yana yaslanmamış (sola hizalı), satır uzunluğu 80 karakteri aşmıyor ve kullanıcı renk geçersiz kılmalarına izin veriyor (1.4.8).", level: "AAA" }
+            ]
+          },
+          {
+            id: "4.10",
+            title: "4.10 Duyusal Özellikler (Sensory Characteristics)",
+            wcag: [{ code: "1.3.3", name: "Duyusal Özellikler", level: "A" }],
+            guideHtml: `
+              <p class="text-sm">Kullanıcı talimatları yalnızca şekil, boyut, görsel konum veya sese dayanmamalıdır. Örneğin <em>"Devam etmek için sağ üstteki yeşil yuvarlak düğmeye tıklayın"</em> yerine <em>"Devam etmek için sağ üstteki yeşil 'Gönder' düğmesine tıklayın"</em> şeklinde metin etiketi belirtilmelidir.</p>
+            `,
+            failures: [
+              "'Soldaki sütundan seçim yapın' veya 'Bip sesini duyduğunuzda başlayın' gibi yalnızca duyusal ipuçlarına dayalı talimatlar vermek."
+            ],
+            checklist: [
+              { id: "4.10-c1", text: "Tüm talimatlar ve yönlendirmeler renk, konum, şekil veya sese ek olarak metinsel isim/etiket içeriyor (1.3.3).", level: "A" }
+            ]
+          },
+          {
+            id: "4.11",
+            title: "4.11 Metin Dışı İçerik İçin Alternatif Metin (Alt Text)",
+            wcag: [{ code: "1.1.1", name: "Metin Dışı İçerik", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Bilgilendirici görseller içeriği, işlevsel simgeler (düğme/bağlantı) eylemi açıklamalıdır. Tamamen dekoratif görseller ise ekran okuyucuların atlaması için <code>alt=""</code> veya <code>aria-hidden="true"</code> ile gizlenmelidir. Karmaşık grafikler için <code>aria-describedby</code> ile uzun metin açıklaması bağlanmalıdır.</p>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>&lt;img src="satis-grafigi.png" alt="1-4. Çeyrek Satış Verileri" aria-describedby="grafik-aciklama"&gt;
+&lt;p id="grafik-aciklama"&gt;Bu grafik yıl boyunca üç aylık satışların 12.000$'dan 38.000$'a yükseldiğini göstermektedir.&lt;/p&gt;</code></pre>
+            `,
+            failures: [
+              "Görsellerde alt niteliğinin tamamen eksik olması veya 'image1.jpg' gibi dosya adlarının yazılması.",
+              "Dekoratif kenarlık görsellerinin ekran okuyucular tarafından gereksiz yere seslendirilmesi."
+            ],
+            checklist: [
+              { id: "4.11-c1", text: "Bilgilendirici ve işlevsel tüm görseller/ikonlar amacına uygun alt metne sahip; dekoratif görseller alt='' ile gizlenmiş (1.1.1).", level: "A" }
+            ]
+          },
+          {
+            id: "4.12",
+            title: "4.12 Metin Görselleri (Images of Text)",
+            wcag: [{ code: "1.4.5", name: "Metin Görselleri", level: "AA" }],
+            guideHtml: `
+              <p class="text-sm">Gerçek HTML/CSS metni ile aynı görsel sunum elde edilebiliyorsa, metin içeren görseller (banner afişleri, resim düğmeler) kullanılmamalıdır. Yalnızca marka logoları ve sanatsal kaligrafi gibi zorunlu durumlar istisnadır.</p>
+            `,
+            failures: [
+              "Kampanya sloganlarını veya düğme yazılarını JPEG/PNG görseli içine gömmek."
+            ],
+            checklist: [
+              { id: "4.12-c1", text: "Logo dışındaki tüm başlık, banner ve düğme metinleri görsel dosyası yerine seçilebilir gerçek HTML metni olarak uygulanmış (1.4.5).", level: "AA" }
+            ]
+          },
+          {
+            id: "4.13",
+            title: "4.13 İçerik Dili ve Bölümlerin Dili",
+            wcag: [
+              { code: "3.1.1", name: "Sayfa Dili", level: "A" },
+              { code: "3.1.2", name: "Bölümlerin Dili", level: "AA" },
+              { code: "3.1.6", name: "Telaffuz", level: "AAA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Ekran okuyucuların doğru seslendirme motoru ve aksanı seçebilmesi için kök <code>&lt;html lang="tr"&gt;</code> etiketi BCP 47 dil koduna uygun tanımlanmalıdır (3.1.1). Sayfa içinde farklı dilde geçen ifadeler ise kendi etiketinde <code>lang</code> niteliği ile sarılmalıdır (3.1.2).</p>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>&lt;html lang="tr"&gt;
+&lt;p&gt;Daha fazla bilgi için &lt;a href="/en" lang="en"&gt;Home Page&lt;/a&gt; bağlantısını ziyaret edin.&lt;/p&gt;</code></pre>
+            `,
+            failures: [
+              "<html> etiketinde lang niteliğinin eksik olması veya lang='turkish' gibi geçersiz kod kullanılması.",
+              "Sayfa içindeki yabancı dil alıntılarının lang niteliği ile işaretlenmemesi."
+            ],
+            checklist: [
+              { id: "4.13-c1", text: "Kök <html> öğesinde geçerli BCP 47 dil kodu (lang='tr') tanımlı (3.1.1).", level: "A" },
+              { id: "4.13-c2", text: "Sayfa içinde farklı dilde yer alan kelime ve alıntılar ilgili öğede lang niteliği ile işaretlenmiş (3.1.2).", level: "AA" }
+            ]
+          },
+          {
+            id: "4.14",
+            title: "4.14 Okunabilirlik Düzeyi (Readability Level)",
+            wcag: [{ code: "3.1.5", name: "Okuma Düzeyi", level: "AAA" }],
+            guideHtml: `
+              <p class="text-sm">Ana içerikler alt ortaöğretim (6–9. sınıf) okuma düzeyini aşan karmaşık akademik veya hukuki dil içeriyorsa, yanında sadeleştirilmiş bir özet veya anlaşılır alternatif sürüm sunulmalıdır.</p>
+            `,
+            failures: [
+              "Hizmet şartları veya talimatların karmaşık jargonla yazılıp sade dil özeti sunulmaması."
+            ],
+            checklist: [
+              { id: "4.14-c1", text: "Karmaşık veya teknik metinler için sade dilde yazılmış özet veya anlaşılır alternatif açıklama sağlanmış (3.1.5).", level: "AAA" }
+            ]
+          },
+          {
+            id: "4.15",
+            title: "4.15 Önerilen Ek Kaynaklar (İçerik Erişilebilirliği)",
+            wcag: [{ code: "Referans", name: "W3C, WebAIM, MDN ve Deque Kaynakları", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+                <li><strong>W3C WCAG Understanding Belgeleri:</strong> Info & Relationships (1.3.1), Meaningful Sequence (1.3.2), Sensory Characteristics (1.3.3), Use of Color (1.4.1), Contrast Minimum (1.4.3), Images of Text (1.4.5), Visual Presentation (1.4.8), Non-Text Contrast (1.4.11), Link Purpose (2.4.4 / 2.4.9), Multiple Ways (2.4.5), Location (2.4.8), Language of Page/Parts (3.1.1 / 3.1.2), Reading Level (3.1.5).</li>
+                <li><strong>WebAIM & Deque:</strong> WebAIM Semantic Structure, Color Contrast Checker, Reading Order, Accessible Links ve Plain Language Guidelines.</li>
+              </ul>
+            `,
+            failures: [],
+            checklist: [
+              { id: "4.15-c1", text: "İçerik erişilebilirliği bulguları ilgili W3C Understanding belgeleriyle çapraz kontrol edildi.", level: "AA" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-5",
+        number: "Modül 5",
+        title: "Yardımcı Teknolojilerle Test",
+        summary: "Ekran okuyucu temelleri (NVDA, JAWS, VoiceOver, TalkBack), gelişmiş ARIA desenleri (Tablolar, Sekmeler, Akordeonlar, Modallar), Sesle Kontrol (2.5.3) ve Büyüteç/Switch/Göz Takibi testleri.",
+        sections: [
+          {
+            id: "5.1",
+            title: "5.1 Ekran Okuyucu Test Temelleri ve Kısayollar",
+            wcag: [
+              { code: "4.1.2", name: "İsim, Rol, Değer", level: "A" },
+              { code: "4.1.3", name: "Durum Mesajları", level: "AA" },
+              { code: "3.3.1 / 3.3.2", name: "Hata Tanımlama ve Etiketler", level: "A" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Ekran okuyucular pikselleri değil, DOM'dan üretilen <strong>Erişilebilirlik Ağacını (Accessibility Tree)</strong> okur. Her etkileşimli öğenin <em>İsim (Name), Rol (Role) ve Durum/Değer (State/Value)</em> bilgisi programatik olarak sunulmalıdır.</p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-3 text-xs">
+                <div class="subtle-box p-3 rounded-lg">
+                  <p class="font-bold mb-1">Masaüstü Ekran Okuyucu Kısayolları:</p>
+                  <ul class="list-disc pl-4 space-y-1">
+                    <li><strong>NVDA (Windows):</strong> Tarama Modu (Browse) ve Odak Modu (Focus). <code>H</code> (Başlık), <code>D</code> (Landmark), <code>F</code> (Form), <code>Insert+F7</code> (Öğeler Listesi), <code>NVDA+Aşağı Ok</code> (Sürekli oku).</li>
+                    <li><strong>JAWS (Windows):</strong> Sanal PC İmleci. <code>Insert+F6</code> (Başlıklar), <code>Insert+F7</code> (Bağlantılar), <code>Insert+F3</code> (Bölgeler), <code>Ctrl</code> (Sesi durdur).</li>
+                    <li><strong>VoiceOver (macOS):</strong> <code>VO = Control+Option</code>. <code>VO+Sağ/Sol Ok</code>, <code>VO+Cmd+H</code> (Başlık), <code>VO+U</code> (Rotor menüsü).</li>
+                  </ul>
+                </div>
+                <div class="subtle-box p-3 rounded-lg">
+                  <p class="font-bold mb-1">Form & Canlı Bölge (Live Region) Standartları:</p>
+                  <ul class="list-disc pl-4 space-y-1">
+                    <li>Zorunlu alanlar yalnızca kırmızı yıldızla değil <code>required</code> / <code>aria-required="true"</code> ile işaretlenmelidir.</li>
+                    <li>Hata mesajları <code>aria-invalid="true"</code> ve <code>aria-describedby</code> ile alana bağlanmalıdır.</li>
+                    <li>Dinamik bildirimler için <code>aria-live="polite"</code>, <code>role="status"</code> veya acil hatalarda <code>role="alert"</code> kullanılmalıdır.</li>
+                  </ul>
+                </div>
+              </div>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>&lt;!-- Erişilebilir Form Hatası ve Canlı Bildirim Örneği --&gt;
+&lt;label for="email"&gt;E-posta Adresi&lt;/label&gt;
+&lt;input type="email" id="email" required aria-required="true" aria-invalid="true" aria-describedby="email-error"&gt;
+&lt;span id="email-error" role="alert"&gt;Lütfen geçerli bir e-posta adresi girin.&lt;/span&gt;
+
+&lt;div role="status" aria-live="polite"&gt;Sepette 5 ürün var&lt;/div&gt;</code></pre>
+            `,
+            failures: [
+              "<div> veya <span> ile yapılan özel düğmelerde role='button' ve klavye olaylarının eksik olması.",
+              "Dinamik olarak ekrana basılan hata veya başarı mesajlarının ekran okuyucu tarafından anons edilmemesi (4.1.3).",
+              "Tek Sayfa Uygulamalarında (SPA) sayfa geçişi sonrası odağın ve sayfa başlığının güncellenmemesi."
+            ],
+            checklist: [
+              { id: "5.1-c1", text: "Tüm UI bileşenleri ekran okuyucuda doğru İsim, Rol ve Durum/Değer ile anons ediliyor (4.1.2).", level: "A" },
+              { id: "5.1-c2", text: "Form etiketleri, zorunlu alanlar (required) ve hata mesajları (aria-describedby) programatik olarak ilişkilendirilmiş (3.3.1 / 3.3.2).", level: "A" },
+              { id: "5.1-c3", text: "Dinamik durum mesajları ve uyarılar odak çalmadan aria-live / role='status' / role='alert' ile otomatik anons ediliyor (4.1.3).", level: "AA" }
+            ]
+          },
+          {
+            id: "5.2",
+            title: "5.2 İleri Düzey Ekran Okuyucu Teknikleri (Tablolar, Sekmeler, Akordeonlar)",
+            wcag: [
+              { code: "1.3.1", name: "Karmaşık Bileşen İlişkileri", level: "A" },
+              { code: "4.1.2", name: "ARIA Durum ve Özellikleri", level: "A" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Karmaşık bileşenlerde ekran okuyucu kullanıcılarının bağlamı kaybetmemesi için doğru ARIA ve HTML ilişkileri kurulmalıdır:</p>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto mb-2" style="background-color: var(--code-bg); color: var(--code-text);"><code>&lt;!-- 1. Veri Tablosu Başlık İlişkilendirme --&gt;
+&lt;table&gt;
+  &lt;caption&gt;3. Çeyrek Satış Raporu&lt;/caption&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;Ürün&lt;/th&gt;&lt;th scope="col"&gt;Gelir&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;&lt;tr&gt;&lt;th scope="row"&gt;Dizüstü Bilgisayar&lt;/th&gt;&lt;td&gt;1.234.567₺&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;!-- 2. Erişilebilir Sekme Paneli (Tablist) ve Akordeon --&gt;
+&lt;div role="tablist" aria-label="Hesap Ayarları"&gt;
+  &lt;button role="tab" aria-selected="true" aria-controls="profil-panel" id="profil-tab"&gt;Profil&lt;/button&gt;
+  &lt;button role="tab" aria-selected="false" aria-controls="guvenlik-panel" id="guvenlik-tab"&gt;Güvenlik&lt;/button&gt;
+&lt;/div&gt;
+&lt;div role="tabpanel" id="profil-panel" aria-labelledby="profil-tab"&gt;...&lt;/div&gt;
+
+&lt;button aria-expanded="false" aria-controls="sss1"&gt;İade politikanız nedir?&lt;/button&gt;
+&lt;div id="sss1" hidden&gt;30 gün içinde iade kabul edilir.&lt;/div&gt;</code></pre>
+            `,
+            failures: [
+              "Veri tablolarında <th> ve scope='col'/'row' (çok düzeyli tablolarda id/headers) kullanılmaması.",
+              "Akordeon düğmelerinde aria-expanded durumunun açılıp kapandığında güncellenmemesi."
+            ],
+            checklist: [
+              { id: "5.2-c1", text: "Veri tablolarında <caption>, <th scope='col/row'> (karmaşık tablolarda id/headers) hücrelerle doğru ilişkilendirilmiş (1.3.1).", level: "A" },
+              { id: "5.2-c2", text: "Sekme panelleri (tablist/tab/tabpanel/aria-selected) ve akordeonlar (aria-expanded) ekran okuyucuda durumlarını doğru bildiriyor (4.1.2).", level: "A" }
+            ]
+          },
+          {
+            id: "5.3",
+            title: "5.3 Sesle Kontrol Testi (Label in Name - WCAG 2.5.3)",
+            wcag: [
+              { code: "2.5.3", name: "Etiket İsimde (Label in Name)", level: "A" },
+              { code: "4.1.2", name: "İsim, Rol, Değer", level: "A" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Dragon NaturallySpeaking, Windows Voice Access, macOS Voice Control veya Android Voice Access kullanan bireyler ekranda gördükleri metni söyleyerek (örn. <em>"Gönder'e tıkla"</em>) işlem yaparlar. Bunun çalışması için bileşenin programatik erişilebilir adı (<code>aria-label</code>), ekranda görünen metni birebir içermelidir.</p>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>&lt;!-- Sesle Kontrol ve Sürükle-Bırak Alternatifi Örneği --&gt;
+&lt;li&gt;
+  &lt;span&gt;Görev 1&lt;/span&gt;
+  &lt;button aria-label="Görev 1 öğesini yukarı taşı"&gt;↑&lt;/button&gt;
+  &lt;button aria-label="Görev 1 öğesini aşağı taşı"&gt;↓&lt;/button&gt;
+&lt;/li&gt;</code></pre>
+            `,
+            failures: [
+              "Görsel etiketi 'Ara' olan bir düğmenin aria-label değerinin 'Sorguyu Başlat' olması (sesli komutu bozar).",
+              "Aynı sayfada benzersiz etiketi olmayan çok sayıda 'Düzenle' düğmesi bulunması (kullanıcıyı 'Numaraları göster' katmanına zorlar)."
+            ],
+            checklist: [
+              { id: "5.3-c1", text: "Tüm düğme ve kontrollerin programatik erişilebilir adı (aria-label), ekranda görünen metin etiketini içeriyor (2.5.3).", level: "A" }
+            ]
+          },
+          {
+            id: "5.4",
+            title: "5.4 Daha Az Yaygın Yardımcı Teknolojiler (Büyüteç, Switch, Göz Takibi)",
+            wcag: [
+              { code: "2.5.1", name: "İşaretçi Hareketleri", level: "A" },
+              { code: "2.5.4", name: "Hareketle Etkinleştirme", level: "A" }
+            ],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Ekran Büyüteçleri (ZoomText, Windows Magnifier, macOS Zoom):</strong> Odak göstergesi ve imleç takip edilebilir olmalı, yüksek büyütmede içerikler üst üste binmemelidir.</li>
+                <li><strong>Göz ve Baş Takibi Sistemleri (Tobii vb.):</strong> Bekleme (dwell-click) ile tıklama için hedefler yeterince büyük ve aralıklı olmalı; üzerine gelince (hover) kontrolsüz açılan menüler bulunmamalıdır.</li>
+                <li><strong>Anahtar (Switch) Cihazları:</strong> Sıralı tarama (scanning) düzeni görsel akışla eşleşmeli ve hiçbir bileşende sıkışmamalıdır.</li>
+              </ul>
+            `,
+            failures: [
+              "Göz takibi kullanıcıları için tıklama hedeflerinin çok küçük ve bitişik olması.",
+              "Cihazı sallama veya eğme (motion actuation) ile tetiklenen işlevlerin standart düğme alternatifi ve kapatma seçeneği olmaması (2.5.4)."
+            ],
+            checklist: [
+              { id: "5.4-c1", text: "Hareket/sallama ile tetiklenen işlevler standart kontrollerle de yapılabiliyor ve devre dışı bırakılabiliyor (2.5.4).", level: "A" }
+            ]
+          },
+          {
+            id: "5.5",
+            title: "5.5 Önerilen Ek Kaynaklar (Yardımcı Teknolojiler)",
+            wcag: [{ code: "Referans", name: "Ekran Okuyucu ve ARIA Kılavuzları", level: "A" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+                <li>W3C ARIA Authoring Practices Guide (APG) – Bileşen klavye ve ARIA kalıpları</li>
+                <li>NVDA User Guide (nvaccess.org), JAWS Keystrokes (Freedom Scientific), Apple VoiceOver Guide, Android TalkBack Documentation</li>
+                <li>Windows Voice Access, macOS Voice Control ve WebAIM Screen Reader User Survey</li>
+              </ul>
+            `,
+            failures: [],
+            checklist: [
+              { id: "5.5-c1", text: "Karmaşık özel bileşenler W3C ARIA Authoring Practices Guide (APG) desenleriyle karşılaştırıldı.", level: "A" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-6",
+        number: "Modül 6",
+        title: "Otomatik Erişilebilirlik Testi",
+        summary: "Otomasyonun kapsamı ve %70 kritik boşluk, güven düzeyleri, yanlış pozitif/negatifler, araç seçimi (axe, WAVE, Lighthouse, Pa11y) ve CI/CD entegrasyonu.",
+        sections: [
+          {
+            id: "6.1",
+            title: "6.1 Otomasyonun Kapsamı ve Sınırlamaları (%70 Kritik Boşluk)",
+            wcag: [{ code: "Metodoloji", name: "Otomatik vs. Manuel Denetim Dengesi", level: "AA" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Otomatik araçlar (DOM ve hesaplanmış stilleri tarayarak) eksik alt metinleri, etiketsiz inputları, yinelenen ID'leri ve basit kontrast hatalarını hızla bulur. Ancak erişilebilirlik engellerinin yalnızca <strong>%10 ila %30'unu</strong> yakalayabilir; kalan <strong>%70-90'lık kritik boşluk</strong> insan denetimi ve yardımcı teknoloji testi gerektirir.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                <div class="subtle-box p-3 rounded-lg">
+                  <p class="font-bold mb-1">Yanlış Pozitifler (False Positives):</p>
+                  <p>Araç sorun bildirir ama gerçekte engel yoktur (örn. devre dışı bırakılmış bir düğmedeki kontrast uyarısı veya ekran okuyucuya özel metin içeren bağlantı).</p>
+                </div>
+                <div class="subtle-box p-3 rounded-lg">
+                  <p class="font-bold mb-1">Yanlış Negatifler (False Negatives - Tehlikeli):</p>
+                  <p>Sayfa otomatik testten geçer ama kullanılamaz: Örn. <code>alt="resim"</code> yazılmış anlamsız alt metin veya klavye ile çalışmayan ama ARIA etiketi olan düğme.</p>
+                </div>
+              </div>
+            `,
+            failures: [
+              "Otomatik tarama skorunun (%100 Lighthouse vb.) çıkmasını sitenin tamamen erişilebilir olduğu şeklinde yorumlamak.",
+              "Otomatik araç çıktılarındaki yanlış pozitifleri manuel doğrulamadan doğrudan geliştiriciye iletmek."
+            ],
+            checklist: [
+              { id: "6.1-c1", text: "Otomatik tarama sonuçları insan gözüyle incelenerek yanlış pozitifler (false positives) ayıklandı.", level: "AA" }
+            ]
+          },
+          {
+            id: "6.2",
+            title: "6.2 Otomatik Test Araçlarını Seçme ve Kullanma",
+            wcag: [{ code: "Araçlar", name: "axe DevTools, WAVE, Lighthouse, Pa11y", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>axe DevTools / axe-core:</strong> En düşük yanlış pozitif oranına sahip endüstri standardı kural motoru; Jest, Playwright ve Cypress testlerine gömülebilir.</li>
+                <li><strong>WAVE (WebAIM):</strong> Sayfa üzerine görsel katmanlar ekleyerek yapıyı ve hataları bağlam içinde gösterir; dış sunucuya veri göndermez.</li>
+                <li><strong>Lighthouse (Chrome DevTools):</strong> Hızlı denetimler ve komut satırı kontrolleri için uygundur.</li>
+                <li><strong>Pa11y:</strong> Site haritası üzerinden çoklu sayfaları komut satırında tarayan CI/CD dostu araç.</li>
+              </ul>
+            `,
+            failures: [
+              "Otomatik testleri yalnızca masaüstü ekran boyutunda çalıştırıp mobil/tablet kırılma noktalarını (breakpoints) taramamak."
+            ],
+            checklist: [
+              { id: "6.2-c1", text: "Seçilen otomatik araç (axe/WAVE/Lighthouse) hedef WCAG sürümüne göre yapılandırıldı ve farklı ekran boyutlarında çalıştırıldı.", level: "AA" }
+            ]
+          },
+          {
+            id: "6.3",
+            title: "6.3 CI/CD Süreçlerine Sürekli Erişilebilirlik Otomasyonu Entegrasyonu",
+            wcag: [{ code: "CI/CD", name: "Sürekli Entegrasyon Katmanları", level: "AA" }],
+            guideHtml: `
+              <ol class="list-decimal pl-5 space-y-1 text-sm">
+                <li><strong>Commit Öncesi (Pre-Commit):</strong> <code>eslint-plugin-jsx-a11y</code> ile kod yazarken statik kural denetimi.</li>
+                <li><strong>Derleme Zamanı (Build-Time):</strong> Derlenen HTML çıktısında geçerli ARIA ve başlık sırası kontrolü.</li>
+                <li><strong>Pull Request Otomasyonu:</strong> Jest (<code>jest-axe</code>) birim testleri ve Playwright/Cypress entegrasyon testleri.</li>
+                <li><strong>Dağıtım Öncesi (Staging):</strong> Kritik kullanıcı akışlarında <code>pa11y-ci</code> veya Lighthouse taramaları.</li>
+                <li><strong>Dağıtım Sonrası İzleme:</strong> Canlı ortamda zamanlanmış regresyon taramaları ve trend panoları.</li>
+              </ol>
+            `,
+            failures: [
+              "Düşük öncelikli uyarılar için derlemeyi (build) kilitleyerek ekibin otomasyonu tamamen kapatmasına yol açmak."
+            ],
+            checklist: [
+              { id: "6.3-c1", text: "Geliştirme veya CI/CD hattına temel erişilebilirlik kuralları (linter, birim veya entegrasyon testi) entegre edildi.", level: "AA" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-7",
+        number: "Modül 7",
+        title: "Bilişsel Erişilebilirlik ve Görev Odaklı Engeller",
+        summary: "Dil karmaşıklığı, kısaltmalar, hata önerisi ve önleme (3.3.3/3.3.4/3.3.6), yardım ve gereksiz tekrarı önleme (3.3.7) ve erişilebilir kimlik doğrulama (3.3.8/3.3.9).",
+        sections: [
+          {
+            id: "7.1",
+            title: "7.1 Dil Karmaşıklığı, Alışılmadık Kelimeler ve Kısaltmalar",
+            wcag: [
+              { code: "3.1.3", name: "Alışılmadık Kelimeler", level: "AAA" },
+              { code: "3.1.4", name: "Kısaltmalar", level: "AAA" }
+            ],
+            guideHtml: `
+              <p class="text-sm">Bilişsel veya öğrenme güçlüğü olan bireyler ile dili akıcı konuşamayan kullanıcılar için teknik jargon, deyimler ve kısaltmalar (örn. CVV, IBAN, SGK) ilk geçtikleri yerde açılımlarıyla ve erişilebilir açıklamalarla sunulmalıdır.</p>
+            `,
+            failures: [
+              "Formlarda 'CVV' veya 'Vergi Kimlik No' gibi kısaltmaları hiçbir açıklama veya ipucu olmadan kullanmak."
+            ],
+            checklist: [
+              { id: "7.1-c1", text: "Teknik terimler ve kısaltmalar ilk kullanıldıkları yerde açık ve erişilebilir biçimde açıklanmış (3.1.3 / 3.1.4).", level: "AAA" }
+            ]
+          },
+          {
+            id: "7.2",
+            title: "7.2 Hatalarda Kullanıcıyı Destekleme: Hata Önerisi ve Önleme",
+            wcag: [
+              { code: "3.3.3", name: "Hata Önerisi", level: "AA" },
+              { code: "3.3.4", name: "Hata Önleme (Yasal, Finansal, Veri)", level: "AA" },
+              { code: "3.3.6", name: "Hata Önleme (Tümü)", level: "AAA" }
+            ],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm mb-2">
+                <li><strong>Hata Önerisi (3.3.3 - AA):</strong> "Geçersiz giriş" gibi belirsiz mesajlar yerine nasıl düzeltileceğini söyleyen öneriler sunun (Örn. <em>"Lütfen ornek@alanadi.com biçiminde geçerli bir e-posta girin"</em>).</li>
+                <li><strong>Hata Önleme (3.3.4 - AA):</strong> Finansal ödemeler, yasal sözleşmeler veya geri alınamaz veri silme işlemlerinde gönderim öncesi <strong>gözden geçirme/özet ekranı</strong>, <strong>erişilebilir onay diyaloğu</strong> veya <strong>geri alma (undo)</strong> imkanı sağlanmalıdır.</li>
+              </ul>
+              <pre class="p-3 rounded-lg text-xs overflow-x-auto" style="background-color: var(--code-bg); color: var(--code-text);"><code>&lt;!-- Etkili Hata Önerisi Örneği (3.3.3) --&gt;
+&lt;label for="tarih"&gt;Doğum Tarihi (GG/AA/YYYY)&lt;/label&gt;
+&lt;input type="text" id="tarih" aria-describedby="tarih-hata" aria-invalid="true"&gt;
+&lt;div id="tarih-hata" role="alert"&gt;Tarih biçimi hatalı. Lütfen 25/04/1990 şeklinde girin.&lt;/div&gt;</code></pre>
+            `,
+            failures: [
+              "Tarayıcının yerel alert() veya confirm() pencerelerini odak yönetimi olmadan kullanmak.",
+              "Ödeme veya veri silme işlemlerinde kullanıcıya girdilerini kontrol etme ve düzeltme fırsatı vermemek."
+            ],
+            checklist: [
+              { id: "7.2-c1", text: "Form hatalarında kullanıcıya hatayı nasıl düzelteceğini gösteren açık ve yapıcı öneriler sunuluyor (3.3.3).", level: "AA" },
+              { id: "7.2-c2", text: "Finansal, yasal veya veri silme işlemlerinde gönderim öncesi özet/onay ekranı veya geri alma mekanizması var (3.3.4).", level: "AA" }
+            ]
+          },
+          {
+            id: "7.3",
+            title: "7.3 Yardım Sağlama ve Gereksiz Tekrarı Azaltma (WCAG 3.3.7)",
+            wcag: [
+              { code: "3.3.2", name: "Etiketler veya Talimatlar", level: "A" },
+              { code: "3.3.7", name: "Gereksiz Giriş (Redundant Entry - WCAG 2.2)", level: "A" },
+              { code: "3.3.5", name: "Yardım", level: "AAA" }
+            ],
+            guideHtml: `
+              <p class="text-sm"><strong>Gereksiz Giriş (3.3.7 - Seviye A, WCAG 2.2):</strong> Kullanıcının aynı oturum/süreç içinde daha önce girdiği bilgileri (örn. teslimat adresini fatura adresi olarak tekrar yazmak) yeniden girmesi zorunlu tutulmamalı; otomatik doldurulmalı veya tek tıkla kopyalama ("Teslimat adresiyle aynı") seçeneği sunulmalıdır.</p>
+            `,
+            failures: [
+              "Yalnızca yer tutucu (placeholder) metni etiket olarak kullanmak (yazmaya başlayınca kaybolur).",
+              "Çok adımlı formlarda kullanıcının önceki adımda girdiği ad, e-posta veya adres bilgisini tekrar yazmasını istemek."
+            ],
+            checklist: [
+              { id: "7.3-c1", text: "Tüm giriş alanlarında kalıcı ve görünür etiketler ile biçim talimatları mevcut; yalnızca placeholder kullanılmamış (3.3.2).", level: "A" },
+              { id: "7.3-c2", text: "Aynı süreçte daha önce girilen bilgiler otomatik taşınıyor veya tek tıkla seçilebiliyor; gereksiz tekrar istenmiyor (3.3.7).", level: "A" }
+            ]
+          },
+          {
+            id: "7.4",
+            title: "7.4 Erişilebilir Kimlik Doğrulama (WCAG 3.3.8 & 3.3.9)",
+            wcag: [
+              { code: "3.3.8", name: "Erişilebilir Kimlik Doğrulama (WCAG 2.2)", level: "AA" },
+              { code: "3.3.9", name: "Erişilebilir Kimlik Doğrulama (Bilişsel Test Yok)", level: "AAA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Giriş ve çok faktörlü kimlik doğrulama (MFA) süreçleri kullanıcıyı karmaşık şifreleri ezberlemeye, bulmaca çözmeye veya matematiksel işlem yapmaya zorlamamalıdır:</p>
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li>Parola alanlarına <strong>yapıştırma (paste) ve parola yöneticisi otomatik doldurma</strong> izin verilmelidir.</li>
+                <li>Biyometrik giriş (Face ID, parmak izi), Passkey veya e-posta sihirli bağlantısı (magic link) gibi alternatifler desteklenmelidir.</li>
+                <li>Görsel bulmaca tabanlı CAPTCHA yerine erişilebilir alternatifler veya güvenilir cihaz doğrulaması sunulmalıdır.</li>
+              </ul>
+            `,
+            failures: [
+              "Parola veya doğrulama kodu alanlarında kopyala-yapıştır (paste) özelliğini engellemek.",
+              "Sesli veya bilişsel yük gerektirmeyen alternatifi olmayan görsel CAPTCHA kullanmak."
+            ],
+            checklist: [
+              { id: "7.4-c1", text: "Giriş ve doğrulama alanlarında parola yöneticisi otomatik doldurma ve yapıştırma (paste) engellenmiyor; bilişsel bulmaca zorunluluğu yok (3.3.8).", level: "AA" }
+            ]
+          },
+          {
+            id: "7.5",
+            title: "7.5 Önerilen Ek Kaynaklar (Bilişsel Erişilebilirlik)",
+            wcag: [{ code: "Referans", name: "W3C COGA ve Accessible Forms", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+                <li>W3C Cognitive Accessibility Guidance Overview (COGA)</li>
+                <li>W3C Accessible Forms Tutorial & Understanding Accessible Authentication (3.3.8)</li>
+              </ul>
+            `,
+            failures: [],
+            checklist: [
+              { id: "7.5-c1", text: "Kimlik doğrulama ve form akışları bilişsel yük açısından W3C COGA ilkeleriyle gözden geçirildi.", level: "AA" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-8",
+        number: "Modül 8",
+        title: "Mobil Erişilebilirlik Testi",
+        summary: "Dokunma hedefleri (2.5.8 24px, iOS 44pt, Android 48dp), VoiceOver (iOS) ve TalkBack (Android), duyarlı web viewport/klavye tipleri, yerel uygulama gezinmesi ve cihaz sensörleri.",
+        sections: [
+          {
+            id: "8.1",
+            title: "8.1 Mobile Özel Hususlar ve Dokunma Hedefi Boyutları",
+            wcag: [
+              { code: "2.5.8", name: "Hedef Boyutu (Minimum - WCAG 2.2)", level: "AA" },
+              { code: "2.5.5", name: "Hedef Boyutu (Gelişmiş)", level: "AAA" },
+              { code: "2.5.1", name: "İşaretçi Hareketleri", level: "A" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm">Mobil cihazlarda fare (hover) ve sağ tık yoktur; parlak güneş ışığı, tek elle kullanım veya el titremesi gibi durumsal kısıtlar kalıcı engellerle örtüşür:</p>
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>WCAG 2.5.8 Hedef Boyutu (Minimum - AA):</strong> Etkileşimli dokunma hedefleri en az <strong>24×24 CSS piksel</strong> olmalı veya bitişik hedeflerle çakışmayacak yeterli boşluğa sahip olmalıdır.</li>
+                <li><strong>Platform Standartları (2.5.5 - AAA):</strong> Apple iOS HIG en az <strong>44×44 pt</strong>, Google Android Material Design en az <strong>48×48 dp</strong> hedef boyutu önerir.</li>
+                <li><strong>İşaretçi Hareketleri (2.5.1 - A):</strong> İki parmakla yakınlaştırma (pinch) veya kaydırarak silme (swipe-to-delete) gibi karmaşık hareketlerin tek dokunuşlu düğme alternatifi olmalıdır.</li>
+              </ul>
+            `,
+            failures: [
+              "Temel bilgilerin veya ipuçlarının yalnızca masaüstü hover (üzerine gelme) durumuna gizlenmesi.",
+              "24×24 CSS pikselden küçük ve birbirine çok bitişik ikon düğmeler."
+            ],
+            checklist: [
+              { id: "8.1-c1", text: "Dokunma hedefleri en az 24×24 CSS piksel (önerilen 44pt/48dp) ve yanlış dokunmayı önleyecek aralığa sahip (2.5.8).", level: "AA" },
+              { id: "8.1-c2", text: "Çok parmaklı veya sürükleme tabanlı mobil hareketlerin tek dokunuşlu düğme alternatifi mevcut (2.5.1).", level: "A" }
+            ]
+          },
+          {
+            id: "8.2",
+            title: "8.2 Yerel Mobil Ekran Okuyucularla Test (iOS VoiceOver & Android TalkBack)",
+            wcag: [{ code: "4.1.2", name: "Mobil Erişilebilirlik Özellikleri", level: "A" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1.5 text-sm">
+                <li><strong>iOS VoiceOver:</strong> Tek parmakla sağa/sola kaydırma (sıralı gezinme), çift dokunma (etkinleştirme), iki parmakla döndürme (<strong>Rotor</strong> ile başlık/bağlantı seçimi), iki parmakla Z hareketi (modal kapatma) ve üç parmakla üçlü dokunma (Ekran Perdesi / Screen Curtain).</li>
+                <li><strong>Android TalkBack:</strong> Sağa/sola kaydırma, çift dokunma, yukarı/aşağı kaydırma ile okuma ayrıntı düzeyi (granularity) ve <code>android:contentDescription</code> etiket doğrulaması.</li>
+              </ul>
+            `,
+            failures: [
+              "Mobil uygulamalarda özel bileşenlerin erişilebilirlik özelliklerinin (traits / contentDescription) eksik olması."
+            ],
+            checklist: [
+              { id: "8.2-c1", text: "Arayüz gerçek bir mobil cihazda iOS VoiceOver (Rotor dahil) veya Android TalkBack ile uçtan uca test edildi.", level: "A" }
+            ]
+          },
+          {
+            id: "8.3",
+            title: "8.3 Mobilde Duyarlı (Responsive) Web Testi",
+            wcag: [
+              { code: "1.4.4 / 1.4.10", name: "Viewport Ölçekleme ve Mobil Formlar", level: "AA" }
+            ],
+            guideHtml: `
+              <p class="mb-2 text-sm"><code>&lt;meta name="viewport"&gt;</code> etiketinde <code>user-scalable=no</code> veya <code>maximum-scale=1</code> <strong>kesinlikle kullanılmamalıdır</strong>; aksi halde iki parmakla yakınlaştırma (pinch zoom) engellenir. Ayrıca mobil formlarda doğru sanal klavyeyi açmak için uygun <code>type</code> nitelikleri (<code>email</code>, <code>tel</code>, <code>date</code>, <code>url</code>) kullanılmalı ve etiketler alanların üstüne yerleştirilmelidir.</p>
+            `,
+            failures: [
+              "Viewport meta etiketinde user-scalable=no kullanarak kullanıcının sayfayı büyütmesini engellemek."
+            ],
+            checklist: [
+              { id: "8.3-c1", text: "Viewport meta etiketinde yakınlaştırma kısıtlaması (user-scalable=no) yok ve formlar uygun mobil klavye tiplerini (email/tel) açıyor (1.4.4).", level: "AA" }
+            ]
+          },
+          {
+            id: "8.4",
+            title: "8.4 Yerel Uygulama Gezinme Kalıpları",
+            wcag: [{ code: "2.4.3 / 4.1.2", name: "Mobil Gezinme ve Odak Yönetimi", level: "A" }],
+            guideHtml: `
+              <p class="text-sm">iOS Tab Bar / Navigation Controller ve Android Bottom Navigation / Hamburger Drawer yapılarında aktif sekme durumu bildirilmeli, geri düğmeleri açıklayıcı olmalı, ekran geçişlerinde odak yeni sayfa başlığına taşınmalı ve derin bağlantılar (deep links) erişilebilirlik bağlamını korumalıdır.</p>
+            `,
+            failures: [
+              "Hamburger menü açıldığında ekran okuyucu odağının arka plandaki sayfa öğelerinde dolaşmaya devam etmesi."
+            ],
+            checklist: [
+              { id: "8.4-c1", text: "Mobil sekmeler, çekmece menüler ve ekran geçişleri odak yönetimi ve durum anonslarıyla uyumlu çalışıyor.", level: "A" }
+            ]
+          },
+          {
+            id: "8.5",
+            title: "8.5 Mobile Özel Özelliklerin Değerlendirilmesi (Kamera, Konum, Biyometri)",
+            wcag: [{ code: "2.5.4 / 3.3.8", name: "Cihaz Sensörleri ve Biyometrik Yedekler", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Kamera ve Konum:</strong> İzin diyalogları anlaşılır olmalı; kamera kadrajı/yüz algılama sesli geri bildirim vermeli ve erişemeyenler için manuel veri girişi sunulmalıdır.</li>
+                <li><strong>Biyometrik Kimlik Doğrulama:</strong> Parmak izi veya yüz tanıma için her zaman PIN, parola veya şifre alternatifi sağlanmalıdır.</li>
+              </ul>
+            `,
+            failures: [
+              "Biyometrik giriş başarısız olduğunda veya kullanılamadığında parola/PIN alternatifi sunmamak."
+            ],
+            checklist: [
+              { id: "8.5-c1", text: "Biyometrik doğrulama, kamera ve konum özellikleri için erişilebilir alternatifler ve sesli geri bildirimler mevcut.", level: "AA" }
+            ]
+          },
+          {
+            id: "8.6",
+            title: "8.6 Mobil Test Araçları (Web ve Yerel Arayüzler)",
+            wcag: [{ code: "Araçlar", name: "Accessibility Inspector & Scanner", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Chrome DevTools Cihaz Modu:</strong> Mobil ekran boyutları, dokunma simülasyonu ve CSS piksel ölçümü.</li>
+                <li><strong>Xcode Accessibility Inspector (iOS):</strong> iOS öğe özelliklerini (traits), etiketlerini ve VoiceOver önizlemesini denetler.</li>
+                <li><strong>Android Accessibility Scanner:</strong> Yüklü Android uygulamalarında küçük dokunma hedeflerini, eksik etiketleri ve düşük kontrastı tarar.</li>
+              </ul>
+            `,
+            failures: [],
+            checklist: [
+              { id: "8.6-c1", text: "Platforma uygun mobil denetim aracı (DevTools, Xcode Accessibility Inspector veya Android Accessibility Scanner) kullanıldı.", level: "AA" }
+            ]
+          },
+          {
+            id: "8.7",
+            title: "8.7 Önerilen Ek Kaynaklar (Mobil Erişilebilirlik)",
+            wcag: [{ code: "Referans", name: "Apple HIG & Android Developer Guide", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+                <li>Apple Human Interface Guidelines – Accessibility & Accessibility Inspector Documentation</li>
+                <li>Android Accessibility Developer Guide & Accessibility Scanner</li>
+                <li>TPGi – How to Test WCAG 2.5.8 Target Size (Minimum)</li>
+              </ul>
+            `,
+            failures: [],
+            checklist: [
+              { id: "8.7-c1", text: "Platform yönergeleri (iOS HIG / Android Material Accessibility) denetim bulgularına referans gösterildi.", level: "AA" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-9",
+        number: "Modül 9",
+        title: "Erişilebilirlik Belgelendirme ve Raporlama",
+        summary: "WCAG-EM Adım 5 bulgu raporlama yapısı, nötr ve iş birlikçi iletişim dili, paydaşlara (Geliştirici, Tasarımcı, Ürün Sahibi) özel raporlama ve İnteraktif Bulgu Raporu Oluşturucu.",
+        isReportingModule: true,
+        sections: [
+          {
+            id: "9.1",
+            title: "9.1 Etkili Erişilebilirlik Sorun Raporları Yapılandırma",
+            wcag: [{ code: "WCAG-EM Adım 5", name: "Sonuçların Kaydedilmesi ve Raporlanması", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">İyi yapılandırılmış bir sorun raporu geliştiricilerin ek açıklamaya ihtiyaç duymadan düzeltme yapmasını sağlar. Her raporda şunlar bulunmalıdır:</p>
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Açıklayıcı Başlık:</strong> Etkilenen bileşen + sorunun doğası + kullanıcı etkisi (Örn: <em>"Ödeme formu: Kredi kartı alanlarında programatik etiket yok – ekran okuyucu kullanıcıları alan amacını belirleyemiyor."</em>).</li>
+                <li><strong>Bağlam ve Ortam:</strong> Sayfa URL'si, durum (örn. koyu mod), OS, tarayıcı ve ekran okuyucu sürümü.</li>
+                <li><strong>Yeniden Üretme Adımları:</strong> Ön bilgi varsaymadan adım adım talimatlar.</li>
+                <li><strong>Beklenen vs. Gerçekleşen Davranış:</strong> Olması gereken standart davranış ile gözlemlenen olgusal durum.</li>
+                <li><strong>WCAG Referansı, Kanıt ve Çözüm Önerisi:</strong> Kriter numarası/seviyesi, ekran görüntüsü/kod parçası ve mümkünse anlamsal HTML çözümü.</li>
+              </ul>
+            `,
+            failures: [
+              "'Formda WCAG hatası var' gibi bağlam ve yeniden üretme adımı içermeyen genel başlıklar yazmak."
+            ],
+            checklist: [
+              { id: "9.1-c1", text: "Tespit edilen tüm bulgular; başlık, ortam, yeniden üretme adımları, beklenen/gerçekleşen davranış ve WCAG kriteriyle raporlandı.", level: "A" }
+            ]
+          },
+          {
+            id: "9.2",
+            title: "9.2 Bulguları Etkili ve Yapıcı Şekilde İletme",
+            wcag: [{ code: "İletişim", name: "Nötr ve Suçlayıcı Olmayan Dil", level: "A" }],
+            guideHtml: `
+              <p class="mb-2 text-sm">Raporlarda kişileri veya ekipleri suçlayan ifadeler yerine ürüne odaklanan nesnel bir dil kullanılmalıdır:</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                <div class="p-3 rounded-lg status-fail">
+                  <p class="font-bold">Kaçınılması Gereken (Suçlayıcı):</p>
+                  <p>"Geliştirici etiket eklemeyi unutmuş." / "Tasarım ekibi erişilemez renkler seçmiş."</p>
+                </div>
+                <div class="p-3 rounded-lg status-pass">
+                  <p class="font-bold">Önerilen (Nötr ve Olgusal):</p>
+                  <p>"Giriş alanlarında şu anda programatik olarak ilişkilendirilmiş etiket bulunmuyor." / "Mevcut renk kombinasyonu metin ve arka plan arasında yetersiz kontrast oluşturuyor."</p>
+                </div>
+              </div>
+            `,
+            failures: [
+              "Raporlarda suçlayıcı dil kullanarak geliştirme ve tasarım ekipleriyle savunmacı bir ortam yaratmak."
+            ],
+            checklist: [
+              { id: "9.2-c1", text: "Tüm bulgu raporları nötr, nesnel ve çözüm odaklı bir dille gözden geçirildi.", level: "A" }
+            ]
+          },
+          {
+            id: "9.3",
+            title: "9.3 Farklı Paydaşlarla İletişim (Geliştirici, Tasarımcı, Ürün Sahibi)",
+            wcag: [{ code: "Paydaş Yönetimi", name: "Role Özel Raporlama Dili", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>Geliştiriciler:</strong> Tam bileşen, yeniden üretme adımları, ekran okuyucu çıktısı ve düzeltilmiş anlamsal HTML/ARIA kod örneği bekler.</li>
+                <li><strong>Tasarımcılar / UX Ekipleri:</strong> Algısal ve etkileşim etkisini, işaretlenmiş ekran görüntülerini ve tasarım diliyle uyumlu kontrast/odak önerilerini bekler.</li>
+                <li><strong>Ürün ve İş Paydaşları:</strong> Kimlerin etkilendiğini, hangi kritik iş akışlarının (örn. satın alma) engellendiğini, yasal riskleri ve önceliklendirmeyi bekler.</li>
+              </ul>
+            `,
+            failures: [
+              "Ürün yöneticisine yalnızca ham ARIA kod hataları göndermek veya geliştiriciye teknik detay içermeyen özet iletmek."
+            ],
+            checklist: [
+              { id: "9.3-c1", text: "Rapor çıktısı hem teknik ekipler (kod/adımlar) hem de ürün yöneticileri (kullanıcı etkisi/öncelik) için anlamlı özet içeriyor.", level: "AA" }
+            ]
+          },
+          {
+            id: "9.4",
+            title: "9.4 Önerilen Ek Kaynaklar (W3C WCAG-EM Raporlama Aracı)",
+            wcag: [{ code: "Referans", name: "W3C WCAG-EM Report Tool", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+                <li><strong>W3C WCAG-EM Report Tool:</strong> https://www.w3.org/WAI/eval/report-tool/</li>
+                <li><strong>W3C Accessibility Evaluation Resources:</strong> https://www.w3.org/WAI/test-evaluate/</li>
+              </ul>
+            `,
+            failures: [],
+            checklist: [
+              { id: "9.4-c1", text: "Nihai denetim raporu dışa aktarılarak (.md veya .json) arşivlendi ve ilgili ekiplerle paylaşıldı.", level: "AA" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "mod-10",
+        number: "Modül 10",
+        title: "Ek Kontroller: WCAG 2.2 ve Sık Atlanan Kriterler",
+        summary: "Kaynak metinde ayrıca işlenmeyen ancak denetimlerde sık gereken ek kriterler: odağın örtülmemesi, sayfa başlığı, giriş amacı, tutarlı yardım, işaretçi iptali ve medya alternatifleri.",
+        sections: [
+          {
+            id: "10.1",
+            title: "10.1 Odağın Örtülmemesi (WCAG 2.2)",
+            wcag: [{ code: "2.4.11", name: "Odak Örtülmemeli (Minimum)", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>2.4.11 (AA):</strong> Klavye odağı alan öğe, yapışkan (sticky) başlık, çerez bandı veya sohbet balonu tarafından tamamen örtülmemelidir.</li>
+                <li><strong>2.4.12 (AAA):</strong> Odaktaki öğenin hiçbir bölümü örtülmemelidir.</li>
+                <li><strong>Test:</strong> Sayfayı Tab ile sonuna kadar gezin; çerez bandı açıkken ve %200 yakınlaştırmada tekrarlayın. Odaktaki öğe görünür alana kayıyor mu kontrol edin.</li>
+              </ul>
+            `,
+            failures: [
+              "Yapışkan başlığın, sayfa aşağı kayarken odaktaki bağlantı ve düğmeleri tamamen kapatması."
+            ],
+            checklist: [
+              { id: "10.1-c1", text: "Çerez bandı, yapışkan başlık veya sohbet balonu açıkken odaktaki hiçbir öğe tamamen örtülmüyor (2.4.11).", level: "AA" },
+              { id: "10.1-c2", text: "Odaktaki öğenin hiçbir bölümü örtülmüyor (2.4.12).", level: "AAA" }
+            ]
+          },
+          {
+            id: "10.2",
+            title: "10.2 Sayfa Başlığı, Giriş Amacı, Tutarlı Yardım ve İşaretçi İptali",
+            wcag: [{ code: "2.4.2 / 1.3.5 / 3.2.6 / 2.5.2", name: "Ek Temel Kriterler", level: "A" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>2.4.2 Sayfa Başlığı (A):</strong> Her sayfanın konuyu veya amacı anlatan benzersiz bir &lt;title&gt; değeri olmalıdır.</li>
+                <li><strong>1.3.5 Giriş Amacını Belirleme (AA):</strong> Kişisel bilgi alanları uygun <code>autocomplete</code> değerleriyle işaretlenmelidir.</li>
+                <li><strong>3.2.6 Tutarlı Yardım (A, WCAG 2.2):</strong> İletişim, yardım veya sohbet gibi mekanizmalar sayfalar arasında aynı göreli konumda yer almalıdır.</li>
+                <li><strong>2.5.2 İşaretçi İptali (A):</strong> İşlem fare/dokunma bırakıldığında (up olayı) tetiklenmeli veya iptal edilebilmelidir.</li>
+              </ul>
+            `,
+            failures: [
+              "Tüm sayfalarda aynı &lt;title&gt; kullanmak.",
+              "Yardım bağlantısının sayfadan sayfaya farklı yerde bulunması."
+            ],
+            checklist: [
+              { id: "10.2-c1", text: "Her sayfanın benzersiz ve açıklayıcı bir başlığı (title) var (2.4.2).", level: "A" },
+              { id: "10.2-c2", text: "Ad, e-posta, adres gibi alanlar uygun autocomplete değerleriyle işaretli (1.3.5).", level: "AA" },
+              { id: "10.2-c3", text: "Yardım/iletişim mekanizması tüm sayfalarda tutarlı konumda (3.2.6).", level: "A" },
+              { id: "10.2-c4", text: "Tek işaretçili işlemler down olayında değil, bırakıldığında tetikleniyor veya iptal edilebiliyor (2.5.2).", level: "A" }
+            ]
+          },
+          {
+            id: "10.3",
+            title: "10.3 Önceden Kaydedilmiş ve Canlı Medya Alternatifleri",
+            wcag: [{ code: "1.2.2 / 1.2.4 / 1.2.5", name: "Altyazı ve Sesli Betimleme", level: "AA" }],
+            guideHtml: `
+              <ul class="list-disc pl-5 space-y-1 text-sm">
+                <li><strong>1.2.2 (A):</strong> Kayıtlı videolarda senkron altyazı bulunmalıdır.</li>
+                <li><strong>1.2.4 (AA):</strong> Canlı yayınlarda altyazı sağlanmalıdır.</li>
+                <li><strong>1.2.5 (AA):</strong> Kayıtlı videolarda, görsel bilgi diyalogla aktarılmıyorsa sesli betimleme sağlanmalıdır.</li>
+              </ul>
+            `,
+            failures: [
+              "Altyazısız eğitim videoları yayınlamak.",
+              "Yalnızca otomatik üretilmiş, düzeltilmemiş altyazıya güvenmek."
+            ],
+            checklist: [
+              { id: "10.3-c1", text: "Kayıtlı videolarda doğru ve senkron altyazı var (1.2.2).", level: "A" },
+              { id: "10.3-c2", text: "Canlı yayınlarda altyazı sunuluyor (1.2.4).", level: "AA" },
+              { id: "10.3-c3", text: "Kayıtlı videolarda gerekli yerlerde sesli betimleme var (1.2.5).", level: "AA" }
+            ]
+          }
+        ]
+      }
+    ];
+
+    /**
+     * ============================================================================
+     * UYGULAMA DURUMU (STATE) VE LOCALSTORAGE YÖNETİMİ
+     * ============================================================================
+     */
+    const STORAGE_KEY = "a11y_audit_app_state_v1";
+
+    let appState = {
+      activeModuleId: "mod-1",
+      theme: "light",
+      meta: {
+        project: "",
+        standard: "WCAG 2.1 Seviye AA (EN 301 549)",
+        auditor: "",
+        env: ""
+      },
+      // checks: { [checkId]: { status: 'pending' | 'pass' | 'fail' | 'na', note: '' } }
+      checks: {},
+      // issues: Array of structured WCAG-EM Step 5 issue objects
+      issues: []
+    };
+
+    let currentFilters = {
+      search: "",
+      wcagLevel: "ALL",
+      status: "ALL"
+    };
+
+    let lastFocusedElement = null;
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          appState = {
+            ...appState,
+            ...parsed,
+            meta: { ...appState.meta, ...(parsed.meta || {}) },
+            checks: parsed.checks || {},
+            issues: Array.isArray(parsed.issues) ? parsed.issues : []
+          };
+        }
+      } catch (e) {
+        console.error("LocalStorage okuma hatası:", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        console.error("LocalStorage yazma hatası:", e);
+      }
+    }
+
+    function announceToScreenReader(message) {
+      const announcer = document.getElementById("sr-announcer");
+      if (!announcer) return;
+      announcer.textContent = "";
+      setTimeout(() => {
+        announcer.textContent = message;
+      }, 50);
+    }
+
+    /**
+     * ============================================================================
+     * TEMA YÖNETİMİ (Açık / Koyu / Yüksek Kontrast)
+     * ============================================================================
+     */
+    function applyTheme(themeName) {
+      appState.theme = themeName;
+      document.documentElement.setAttribute("data-theme", themeName);
+      document.querySelectorAll("[data-theme-btn]").forEach(btn => {
+        const isActive = btn.getAttribute("data-theme-btn") === themeName;
+        btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+        if (isActive) {
+          btn.style.backgroundColor = "var(--accent)";
+          btn.style.color = "var(--accent-text)";
+        } else {
+          btn.style.backgroundColor = "var(--bg-surface)";
+          btn.style.color = "var(--text-primary)";
+        }
+      });
+      saveState();
+    }
+
+    /**
+     * ============================================================================
+     * İLERLEME HESAPLAMA VE GEZİNME RENDER İŞLEMLERİ
+     * ============================================================================
+     */
+    function getModuleStats(mod) {
+      let total = 0, pass = 0, fail = 0, na = 0;
+      mod.sections.forEach(sec => {
+        sec.checklist.forEach(item => {
+          total++;
+          const st = appState.checks[item.id]?.status || "pending";
+          if (st === "pass") pass++;
+          else if (st === "fail") fail++;
+          else if (st === "na") na++;
+        });
+      });
+      const completed = pass + fail + na;
+      const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
+      return { total, pass, fail, na, completed, percent };
+    }
+
+    function updateOverallProgress() {
+      let total = 0, pass = 0, fail = 0, na = 0;
+      AUDIT_MODULES.forEach(mod => {
+        const s = getModuleStats(mod);
+        total += s.total;
+        pass += s.pass;
+        fail += s.fail;
+        na += s.na;
+      });
+      const completed = pass + fail + na;
+      const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
+
+      document.getElementById("overall-progress-label").textContent =
+        `Genel Denetim İlerlemesi: %${percent} (${completed} / ${total} madde)`;
+      document.getElementById("overall-stats-summary").textContent =
+        `Geçti: ${pass} | Bulgu/Kaldı: ${fail} | Uygulanamaz: ${na}`;
+      document.getElementById("overall-progress-fill").style.width = `${percent}%`;
+      document.getElementById("overall-progressbar").setAttribute("aria-valuenow", percent);
+      document.getElementById("issue-count-badge").textContent = appState.issues.length;
+    }
+
+    function renderSidebarNav() {
+      const list = document.getElementById("module-nav-list");
+      list.innerHTML = "";
+
+      AUDIT_MODULES.forEach(mod => {
+        const stats = getModuleStats(mod);
+        const isCurrent = mod.id === appState.activeModuleId;
+        const li = document.createElement("li");
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `w-full text-left p-2.5 rounded-lg transition border flex flex-col gap-1 ${isCurrent ? "font-bold" : "font-medium"}`;
+        btn.style.borderColor = isCurrent ? "var(--accent)" : "transparent";
+        btn.style.backgroundColor = isCurrent ? "var(--bg-accent-soft)" : "transparent";
+        if (isCurrent) {
+          btn.setAttribute("aria-current", "page");
+        }
+
+        btn.innerHTML = `
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <span class="uppercase tracking-wider font-extrabold" style="color: var(--accent)">${mod.number}</span>
+            <span class="text-mut font-semibold">${stats.completed}/${stats.total} (%${stats.percent})</span>
+          </div>
+          <div class="text-sm leading-snug">${mod.title}</div>
+          <div class="w-full h-1.5 rounded-full overflow-hidden subtle-box mt-0.5">
+            <div class="h-full" style="width: ${stats.percent}%; background-color: ${stats.fail > 0 ? 'var(--fail-border)' : 'var(--accent)'};"></div>
+          </div>
+        `;
+
+        btn.addEventListener("click", () => {
+          appState.activeModuleId = mod.id;
+          saveState();
+          renderAll();
+          // Mobilde menüyü kapat
+          const sidebar = document.getElementById("sidebar-nav");
+          const mobileBtn = document.getElementById("mobile-menu-btn");
+          if (window.innerWidth < 1024 && !sidebar.classList.contains("hidden")) {
+            sidebar.classList.add("hidden");
+            mobileBtn.setAttribute("aria-expanded", "false");
+          }
+          document.getElementById("main-content").focus();
+          announceToScreenReader(`${mod.number}: ${mod.title} seçildi.`);
+        });
+
+        li.appendChild(btn);
+        list.appendChild(li);
+      });
+    }
+
+    /**
+     * ============================================================================
+     * AKTİF MODÜL İÇERİĞİNİ VE KONTROL LİSTESİNİ RENDER ETME
+     * ============================================================================
+     */
+    function escapeHtml(str) {
+      if (!str) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderActiveModule() {
+      const modIndex = AUDIT_MODULES.findIndex(m => m.id === appState.activeModuleId);
+      const mod = AUDIT_MODULES[modIndex >= 0 ? modIndex : 0];
+      const container = document.getElementById("module-content-area");
+      const stats = getModuleStats(mod);
+
+      // Sayfalama butonlarını güncelle
+      const prevBtn = document.getElementById("btn-prev-module");
+      const nextBtn = document.getElementById("btn-next-module");
+      prevBtn.disabled = modIndex <= 0;
+      nextBtn.disabled = modIndex >= AUDIT_MODULES.length - 1;
+      document.getElementById("pagination-indicator").textContent = `Modül ${modIndex + 1} / ${AUDIT_MODULES.length}`;
+
+      const searchTerm = currentFilters.search.trim().toLowerCase();
+      const levelFilter = currentFilters.wcagLevel;
+      const statusFilter = currentFilters.status;
+
+      let matchedSectionsCount = 0;
+      let sectionsHtml = "";
+
+      mod.sections.forEach(sec => {
+        // Alt bölümdeki kontrol maddelerini filtrele
+        const filteredChecklist = sec.checklist.filter(item => {
+          const itemStatus = appState.checks[item.id]?.status || "pending";
+          const itemNote = (appState.checks[item.id]?.note || "").toLowerCase();
+          const matchLevel = levelFilter === "ALL" || item.level === levelFilter;
+          const matchStatus = statusFilter === "ALL" || itemStatus === statusFilter;
+          const matchSearch = !searchTerm ||
+            item.text.toLowerCase().includes(searchTerm) ||
+            itemNote.includes(searchTerm) ||
+            sec.title.toLowerCase().includes(searchTerm) ||
+            sec.guideHtml.toLowerCase().includes(searchTerm);
+          return matchLevel && matchStatus && matchSearch;
+        });
+
+        // Eğer filtre aktifse ve bu bölümde eşleşen madde yoksa bölümü gizle
+        if (filteredChecklist.length === 0 && (searchTerm || levelFilter !== "ALL" || statusFilter !== "ALL")) {
+          return;
+        }
+
+        matchedSectionsCount++;
+
+        const wcagBadgesHtml = sec.wcag.map(w =>
+          `<span class="wcag-badge">${escapeHtml(w.code)} • ${escapeHtml(w.name)} (Seviye ${escapeHtml(w.level)})</span>`
+        ).join(" ");
+
+        const failuresHtml = (sec.failures && sec.failures.length > 0) ? `
+          <div class="mt-3 p-3 rounded-lg status-fail">
+            <p class="text-xs font-extrabold uppercase tracking-wide mb-1">Dikkat Edilecek Yaygın Hatalar:</p>
+            <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+              ${sec.failures.map(f => `<li>${escapeHtml(f)}</li>`).join("")}
+            </ul>
+          </div>
+        ` : "";
+
+        const checklistItemsHtml = filteredChecklist.map(item => {
+          const checkData = appState.checks[item.id] || { status: "pending", note: "" };
+          const st = checkData.status;
+          let cardBorderStyle = "border-color: var(--border-color);";
+          if (st === "pass") cardBorderStyle = "border-color: var(--pass-border); border-width: 2px;";
+          else if (st === "fail") cardBorderStyle = "border-color: var(--fail-border); border-width: 2px;";
+
+          return `
+            <div class="p-3 sm:p-4 rounded-xl border transition" style="${cardBorderStyle}; background-color: var(--bg-surface);" data-check-card="${item.id}">
+              <div class="flex flex-col md:flex-row md:items-start justify-between gap-3">
+                <div class="flex-1">
+                  <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                    <span class="wcag-badge">Seviye ${escapeHtml(item.level)}</span>
+                    <span class="text-xs font-mono text-mut">#${escapeHtml(item.id)}</span>
+                  </div>
+                  <p class="text-sm sm:text-base font-semibold">${escapeHtml(item.text)}</p>
+                </div>
+
+                <!-- Durum Seçici Buton Grubu -->
+                <div role="group" aria-label="Kontrol maddesi durumu: ${escapeHtml(item.id)}" class="flex flex-wrap items-center gap-1.5 shrink-0">
+                  <button type="button" data-action="set-status" data-check-id="${item.id}" data-status="pass"
+                    aria-pressed="${st === 'pass'}"
+                    class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${st === 'pass' ? 'status-pass' : 'btn-secondary'}">
+                    ✓ Geçti
+                  </button>
+                  <button type="button" data-action="set-status" data-check-id="${item.id}" data-status="fail"
+                    aria-pressed="${st === 'fail'}"
+                    class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${st === 'fail' ? 'status-fail' : 'btn-secondary'}">
+                    ✕ Bulgu Var
+                  </button>
+                  <button type="button" data-action="set-status" data-check-id="${item.id}" data-status="na"
+                    aria-pressed="${st === 'na'}"
+                    class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${st === 'na' ? 'status-na' : 'btn-secondary'}">
+                    — N/A
+                  </button>
+                  ${st !== 'pending' ? `
+                    <button type="button" data-action="set-status" data-check-id="${item.id}" data-status="pending"
+                      class="px-2 py-1.5 rounded-lg text-xs text-mut underline" title="Bekliyor durumuna döndür">
+                      Temizle
+                    </button>
+                  ` : ''}
+                </div>
+              </div>
+
+              <!-- Denetçi Notu ve Bulgu Raporuna Aktarma -->
+              <div class="mt-3 pt-2.5 border-t flex flex-col sm:flex-row items-stretch sm:items-center gap-2" style="border-color: var(--border-color)">
+                <label for="note-${item.id}" class="sr-only">Kontrol maddesi notu (${item.id})</label>
+                <input type="text" id="note-${item.id}" data-action="update-note" data-check-id="${item.id}"
+                  value="${escapeHtml(checkData.note)}"
+                  placeholder="Denetim gözlemi, test edilen sayfa veya teknik not ekleyin..."
+                  class="flex-1 px-3 py-1.5 rounded-lg text-xs surface-card">
+                ${st === 'fail' ? `
+                  <button type="button" data-action="create-issue-from-check"
+                    data-check-id="${item.id}"
+                    data-sec-title="${escapeHtml(sec.title)}"
+                    data-check-text="${escapeHtml(item.text)}"
+                    data-wcag-info="${escapeHtml(sec.wcag.map(w => w.code + ' ' + w.name + ' (Seviye ' + w.level + ')').join(', '))}"
+                    class="btn-primary px-3 py-1.5 rounded-lg text-xs font-bold shrink-0">
+                    + Bulgu Raporuna Ekle
+                  </button>
+                ` : ''}
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        sectionsHtml += `
+          <article class="surface-card rounded-2xl p-4 sm:p-6 mb-5 shadow-sm" aria-labelledby="sec-heading-${sec.id}">
+            <div class="flex flex-wrap items-start justify-between gap-2 pb-3 border-b" style="border-color: var(--border-color)">
+              <div>
+                <h3 id="sec-heading-${sec.id}" class="text-base sm:text-lg font-extrabold">${escapeHtml(sec.title)}</h3>
+                <div class="flex flex-wrap gap-1.5 mt-2">${wcagBadgesHtml}</div>
+              </div>
+            </div>
+
+            <!-- Bölüm 1: Teknik Rehber ve Açıklamalar -->
+            <details class="mt-4 subtle-box rounded-xl p-3 sm:p-4" open>
+              <summary class="font-bold text-sm cursor-pointer select-none flex items-center justify-between">
+                <span>Rehber, Standartlar ve Teknik Detaylar</span>
+                <span class="text-xs font-normal text-mut">Daralt / Genişlet</span>
+              </summary>
+              <div class="mt-3 pt-3 border-t text-sec text-sm" style="border-color: var(--border-color)">
+                ${sec.guideHtml}
+                ${failuresHtml}
+              </div>
+            </details>
+
+            <!-- Bölüm 2: Kontrollü İlerleme Kontrol Listesi -->
+            <div class="mt-4">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-mut mb-2.5">
+                Denetim Kontrol Listesi (${filteredChecklist.length} Kontrol Maddesi)
+              </h4>
+              <div class="space-y-3">
+                ${checklistItemsHtml}
+              </div>
+            </div>
+          </article>
+        `;
+      });
+
+      // Eğer Modül 9 aktifse, İnteraktif Bulgu Raporu Yöneticisini en üste/alta ekle
+      let issueManagerHtml = "";
+      if (mod.isReportingModule) {
+        issueManagerHtml = renderIssueManagerSection();
+      }
+
+      const emptyFilterHtml = matchedSectionsCount === 0 ? `
+        <div class="surface-card rounded-2xl p-8 text-center">
+          <p class="font-bold text-base">Seçili filtrelere uygun kontrol maddesi bu modülde bulunamadı.</p>
+          <p class="text-sm text-mut mt-1">Arama terimini değiştirebilir, filtreleri temizleyebilir veya sol menüden diğer modüllere geçebilirsiniz.</p>
+        </div>
+      ` : "";
+
+      container.innerHTML = `
+        <header class="surface-card rounded-2xl p-4 sm:p-6 mb-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="wcag-badge font-extrabold">${escapeHtml(mod.number)}</span>
+            <span class="text-xs font-bold text-mut">Modül İlerlemesi: %${stats.percent} (${stats.completed}/${stats.total})</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-2">${escapeHtml(mod.title)}</h2>
+          <p class="text-sm text-sec mt-1">${escapeHtml(mod.summary)}</p>
+        </header>
+        ${issueManagerHtml}
+        ${sectionsHtml}
+        ${emptyFilterHtml}
+      `;
+
+      document.getElementById("filter-result-info").textContent =
+        `${mod.number}: ${mod.title} — ${matchedSectionsCount} alt bölüm görüntüleniyor.`;
+    }
+
+    /**
+     * ============================================================================
+     * MODÜL 9: BULGU RAPORLARI LİSTESİ VE YÖNETİCİSİ (WCAG-EM ADIM 5)
+     * ============================================================================
+     */
+    function renderIssueManagerSection() {
+      const issuesListHtml = appState.issues.length === 0 ? `
+        <div class="subtle-box rounded-xl p-4 text-center text-sm text-mut">
+          Henüz kaydedilmiş bir bulgu raporu yok. Herhangi bir kontrol maddesini <strong>"Bulgu Var"</strong> olarak işaretleyip <em>"+ Bulgu Raporuna Ekle"</em> butonuna basabilir veya sağ üstteki butondan yeni bulgu ekleyebilirsiniz.
+        </div>
+      ` : appState.issues.map((iss, idx) => `
+        <div class="subtle-box rounded-xl p-4 space-y-2">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <span class="wcag-badge mr-1.5">BULGU #${idx + 1}</span>
+              <span class="wcag-badge status-fail mr-1.5">${escapeHtml(iss.severity)}</span>
+              <span class="wcag-badge">${escapeHtml(iss.wcag)}</span>
+              <h4 class="font-extrabold text-sm sm:text-base mt-1.5">${escapeHtml(iss.title)}</h4>
+            </div>
+            <div class="flex gap-1.5">
+              <button type="button" data-action="edit-issue" data-issue-id="${iss.id}" class="btn-secondary px-2.5 py-1 rounded-lg text-xs font-semibold">Düzenle</button>
+              <button type="button" data-action="delete-issue" data-issue-id="${iss.id}" class="btn-secondary px-2.5 py-1 rounded-lg text-xs font-semibold" style="color: var(--fail-text)">Sil</button>
+            </div>
+          </div>
+          <p class="text-xs text-mut"><strong>Konum:</strong> ${escapeHtml(iss.location)}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-1">
+            <div class="p-2 rounded surface-card"><strong>Beklenen:</strong> ${escapeHtml(iss.expected)}</div>
+            <div class="p-2 rounded surface-card"><strong>Gerçekleşen:</strong> ${escapeHtml(iss.actual)}</div>
+          </div>
+          ${iss.remediation ? `<p class="text-xs"><strong>Çözüm Önerisi:</strong> ${escapeHtml(iss.remediation)}</p>` : ""}
+        </div>
+      `).join("");
+
+      return `
+        <section aria-labelledby="issue-builder-heading" class="surface-card rounded-2xl p-4 sm:p-6 mb-5 border-2" style="border-color: var(--accent)">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-3 mb-4 border-b" style="border-color: var(--border-color)">
+            <div>
+              <h3 id="issue-builder-heading" class="text-base sm:text-lg font-extrabold">Kayıtlı Erişilebilirlik Bulgu Raporları (${appState.issues.length})</h3>
+              <p class="text-xs text-mut">WCAG-EM Adım 5 formatında kaydedilen tüm uygunsuzluklar dışa aktarılan rapora otomatik eklenir.</p>
+            </div>
+            <button type="button" id="btn-new-issue-direct" class="btn-primary px-4 py-2 rounded-xl text-xs sm:text-sm font-bold">
+              + Yeni Bulgu Raporu Oluştur
+            </button>
+          </div>
+          <div class="space-y-3">
+            ${issuesListHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderAll() {
+      updateOverallProgress();
+      renderSidebarNav();
+      renderActiveModule();
+    }
+
+    /**
+     * ============================================================================
+     * MODAL YÖNETİMİ (Odak Hapsedici / Focus Trap & Odak İadesi)
+     * ============================================================================
+     */
+    function openIssueModal(prefill = {}) {
+      lastFocusedElement = document.activeElement;
+      const backdrop = document.getElementById("issue-modal-backdrop");
+      document.getElementById("issue-id").value = prefill.id || "";
+      document.getElementById("issue-title").value = prefill.title || "";
+      document.getElementById("issue-severity").value = prefill.severity || "Ciddi (Serious)";
+      document.getElementById("issue-wcag").value = prefill.wcag || "";
+      document.getElementById("issue-location").value = prefill.location || "";
+      document.getElementById("issue-steps").value = prefill.steps || "";
+      document.getElementById("issue-expected").value = prefill.expected || "";
+      document.getElementById("issue-actual").value = prefill.actual || "";
+      document.getElementById("issue-impact").value = prefill.impact || "";
+      document.getElementById("issue-remediation").value = prefill.remediation || "";
+
+      backdrop.classList.remove("hidden");
+      backdrop.classList.add("flex");
+      document.getElementById("issue-title").focus();
+    }
+
+    function closeIssueModal() {
+      const backdrop = document.getElementById("issue-modal-backdrop");
+      backdrop.classList.add("hidden");
+      backdrop.classList.remove("flex");
+      if (lastFocusedElement) lastFocusedElement.focus();
+    }
+
+    /**
+     * ============================================================================
+     * DIŞA AKTARIM (MARKDOWN RAPOR & JSON YEDEK)
+     * ============================================================================
+     */
+    function exportMarkdownReport() {
+      const dateStr = new Date().toLocaleDateString("tr-TR");
+      let md = `# Erişilebilirlik Denetim Raporu (WCAG-EM)\n\n`;
+      md += `- **Denetlenen Ürün / URL:** ${appState.meta.project || "Belirtilmedi"}\n`;
+      md += `- **Hedef Standart:** ${appState.meta.standard}\n`;
+      md += `- **Denetçi / Ekip:** ${appState.meta.auditor || "Belirtilmedi"}\n`;
+      md += `- **Test Ortamı:** ${appState.meta.env || "Belirtilmedi"}\n`;
+      md += `- **Rapor Tarihi:** ${dateStr}\n\n`;
+
+      md += `## 1. Tespit Edilen Erişilebilirlik Bulguları (${appState.issues.length} Bulgu)\n\n`;
+      if (appState.issues.length === 0) {
+        md += `_Kayıtlı bulgu raporu bulunmamaktadır._\n\n`;
+      } else {
+        appState.issues.forEach((iss, i) => {
+          md += `### Bulgu #${i + 1}: ${iss.title}\n`;
+          md += `- **Önem Derecesi:** ${iss.severity}\n`;
+          md += `- **WCAG Kriteri:** ${iss.wcag}\n`;
+          md += `- **Konum:** ${iss.location}\n`;
+          md += `- **Yeniden Üretme Adımları:**\n${iss.steps}\n`;
+          md += `- **Beklenen Davranış:** ${iss.expected}\n`;
+          md += `- **Gerçekleşen Davranış:** ${iss.actual}\n`;
+          if (iss.impact) md += `- **Kullanıcı Etkisi:** ${iss.impact}\n`;
+          if (iss.remediation) md += `- **Çözüm Önerisi:** ${iss.remediation}\n`;
+          md += `\n`;
+        });
+      }
+
+      md += `## 2. Denetim Kontrol Listesi Özeti\n\n`;
+      const statusLabels = { pass: "GEÇTİ", fail: "KALDI / BULGU VAR", na: "UYGULANAMAZ", pending: "BEKLİYOR" };
+      AUDIT_MODULES.forEach(mod => {
+        md += `### ${mod.number}: ${mod.title}\n`;
+        mod.sections.forEach(sec => {
+          sec.checklist.forEach(item => {
+            const st = appState.checks[item.id]?.status || "pending";
+            const note = appState.checks[item.id]?.note || "";
+            md += `- **[${statusLabels[st]}]** (${item.id} - Seviye ${item.level}) ${item.text}${note ? ` — _Not: ${note}_` : ""}\n`;
+          });
+        });
+        md += `\n`;
+      });
+
+      const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `erisilebilirlik-denetim-raporu-${new Date().toISOString().slice(0, 10)}.md`;
+      a.click();
+      URL.revokeObjectURL(url);
+      announceToScreenReader("Denetim raporu Markdown dosyası olarak indirildi.");
+    }
+
+    function exportJsonBackup() {
+      const blob = new Blob([JSON.stringify(appState, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `erisilebilirlik-yedek-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      announceToScreenReader("JSON yedek dosyası indirildi.");
+    }
+
+    /**
+     * ============================================================================
+     * OLAY DİNLEYİCİLERİ (EVENT LISTENERS)
+     * ============================================================================
+     */
+    document.addEventListener("DOMContentLoaded", () => {
+      loadState();
+      applyTheme(appState.theme);
+
+      // Metadata alanlarını doldur
+      document.getElementById("meta-project").value = appState.meta.project;
+      document.getElementById("meta-standard").value = appState.meta.standard;
+      document.getElementById("meta-auditor").value = appState.meta.auditor;
+      document.getElementById("meta-env").value = appState.meta.env;
+
+      ["project", "standard", "auditor", "env"].forEach(key => {
+        document.getElementById(`meta-${key}`).addEventListener("input", e => {
+          appState.meta[key] = e.target.value;
+          saveState();
+        });
+      });
+
+      // Tema butonları
+      document.querySelectorAll("[data-theme-btn]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          applyTheme(btn.getAttribute("data-theme-btn"));
+          announceToScreenReader(`Tema değiştirildi: ${btn.textContent}`);
+        });
+      });
+
+      // Mobil menü aç/kapat
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const sidebarNav = document.getElementById("sidebar-nav");
+      mobileMenuBtn.addEventListener("click", () => {
+        const isHidden = sidebarNav.classList.contains("hidden");
+        sidebarNav.classList.toggle("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", isHidden ? "true" : "false");
+      });
+
+      // Arama ve filtreler
+      document.getElementById("search-input").addEventListener("input", e => {
+        currentFilters.search = e.target.value;
+        renderActiveModule();
+      });
+      document.getElementById("filter-wcag-level").addEventListener("change", e => {
+        currentFilters.wcagLevel = e.target.value;
+        renderActiveModule();
+        announceToScreenReader("WCAG seviye filtresi güncellendi.");
+      });
+      document.getElementById("filter-check-status").addEventListener("change", e => {
+        currentFilters.status = e.target.value;
+        renderActiveModule();
+        announceToScreenReader("Durum filtresi güncellendi.");
+      });
+      document.getElementById("btn-clear-filters").addEventListener("click", () => {
+        currentFilters = { search: "", wcagLevel: "ALL", status: "ALL" };
+        document.getElementById("search-input").value = "";
+        document.getElementById("filter-wcag-level").value = "ALL";
+        document.getElementById("filter-check-status").value = "ALL";
+        renderActiveModule();
+        announceToScreenReader("Tüm filtreler temizlendi.");
+      });
+
+      // Önceki / Sonraki modül butonları
+      document.getElementById("btn-prev-module").addEventListener("click", () => {
+        const idx = AUDIT_MODULES.findIndex(m => m.id === appState.activeModuleId);
+        if (idx > 0) {
+          appState.activeModuleId = AUDIT_MODULES[idx - 1].id;
+          saveState();
+          renderAll();
+          document.getElementById("main-content").focus();
+        }
+      });
+      document.getElementById("btn-next-module").addEventListener("click", () => {
+        const idx = AUDIT_MODULES.findIndex(m => m.id === appState.activeModuleId);
+        if (idx < AUDIT_MODULES.length - 1) {
+          appState.activeModuleId = AUDIT_MODULES[idx + 1].id;
+          saveState();
+          renderAll();
+          document.getElementById("main-content").focus();
+        }
+      });
+
+      // Ana içerik alanı delegasyonu (Kontrol listesi durumu, notlar, bulgu oluşturma)
+      document.getElementById("module-content-area").addEventListener("click", e => {
+        const target = e.target.closest("[data-action], #btn-new-issue-direct");
+        if (!target) return;
+
+        if (target.id === "btn-new-issue-direct") {
+          openIssueModal();
+          return;
+        }
+
+        const action = target.getAttribute("data-action");
+        if (action === "set-status") {
+          const checkId = target.getAttribute("data-check-id");
+          const status = target.getAttribute("data-status");
+          if (!appState.checks[checkId]) appState.checks[checkId] = { status: "pending", note: "" };
+          appState.checks[checkId].status = status;
+          saveState();
+          renderAll();
+          const statusTr = { pass: "Geçti", fail: "Bulgu Var", na: "Uygulanamaz", pending: "Bekliyor" };
+          announceToScreenReader(`Kontrol maddesi ${checkId} durumu ${statusTr[status]} olarak işaretlendi.`);
+        } else if (action === "create-issue-from-check") {
+          const checkId = target.getAttribute("data-check-id");
+          const wcagInfo = target.getAttribute("data-wcag-info");
+          const checkText = target.getAttribute("data-check-text");
+          const note = appState.checks[checkId]?.note || "";
+          openIssueModal({
+            title: `[${checkId}] ${checkText.slice(0, 80)}`,
+            wcag: wcagInfo,
+            location: appState.meta.project || "",
+            actual: note || `Kontrol maddesi başarısız: ${checkText}`,
+            expected: checkText
+          });
+        } else if (action === "edit-issue") {
+          const issueId = target.getAttribute("data-issue-id");
+          const found = appState.issues.find(i => i.id === issueId);
+          if (found) openIssueModal(found);
+        } else if (action === "delete-issue") {
+          const issueId = target.getAttribute("data-issue-id");
+          appState.issues = appState.issues.filter(i => i.id !== issueId);
+          saveState();
+          renderAll();
+          announceToScreenReader("Bulgu raporu silindi.");
+        }
+      });
+
+      document.getElementById("module-content-area").addEventListener("input", e => {
+        const target = e.target.closest("[data-action='update-note']");
+        if (!target) return;
+        const checkId = target.getAttribute("data-check-id");
+        if (!appState.checks[checkId]) appState.checks[checkId] = { status: "pending", note: "" };
+        appState.checks[checkId].note = target.value;
+        saveState();
+      });
+
+      // Bulgu Raporları kısayolu (Modül 9'a götürür)
+      document.getElementById("btn-open-issues-view").addEventListener("click", () => {
+        appState.activeModuleId = "mod-9";
+        saveState();
+        renderAll();
+        document.getElementById("main-content").focus();
+      });
+
+      // Bulgu Modal Formu Kaydetme & Kapatma
+      document.getElementById("btn-close-issue-modal").addEventListener("click", closeIssueModal);
+      document.getElementById("btn-cancel-issue").addEventListener("click", closeIssueModal);
+      document.getElementById("issue-form").addEventListener("submit", e => {
+        e.preventDefault();
+        const existingId = document.getElementById("issue-id").value;
+        const issueObj = {
+          id: existingId || "ISS-" + Date.now(),
+          title: document.getElementById("issue-title").value.trim(),
+          severity: document.getElementById("issue-severity").value,
+          wcag: document.getElementById("issue-wcag").value.trim(),
+          location: document.getElementById("issue-location").value.trim(),
+          steps: document.getElementById("issue-steps").value.trim(),
+          expected: document.getElementById("issue-expected").value.trim(),
+          actual: document.getElementById("issue-actual").value.trim(),
+          impact: document.getElementById("issue-impact").value.trim(),
+          remediation: document.getElementById("issue-remediation").value.trim()
+        };
+
+        if (existingId) {
+          const idx = appState.issues.findIndex(i => i.id === existingId);
+          if (idx >= 0) appState.issues[idx] = issueObj;
+        } else {
+          appState.issues.push(issueObj);
+        }
+
+        saveState();
+        closeIssueModal();
+        renderAll();
+        announceToScreenReader("Erişilebilirlik bulgu raporu kaydedildi.");
+      });
+
+      // Escape tuşu ile modalları kapatma (WCAG 2.1.2)
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape") {
+          if (!document.getElementById("issue-modal-backdrop").classList.contains("hidden")) {
+            closeIssueModal();
+          }
+          if (!document.getElementById("confirm-modal-backdrop").classList.contains("hidden")) {
+            document.getElementById("confirm-modal-backdrop").classList.add("hidden");
+            document.getElementById("confirm-modal-backdrop").classList.remove("flex");
+          }
+        }
+      });
+
+      // Dışa / İçe Aktarım
+      document.getElementById("btn-export-md").addEventListener("click", exportMarkdownReport);
+      document.getElementById("btn-export-json").addEventListener("click", exportJsonBackup);
+      document.getElementById("input-import-json").addEventListener("change", e => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = ev => {
+          try {
+            const imported = JSON.parse(ev.target.result);
+            if (imported && typeof imported === "object") {
+              appState = { ...appState, ...imported };
+              saveState();
+              applyTheme(appState.theme || "light");
+              renderAll();
+              announceToScreenReader("JSON yedek dosyası başarıyla yüklendi.");
+            }
+          } catch (err) {
+            announceToScreenReader("Geçersiz JSON dosyası.");
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      // Sıfırlama Onay Modalı
+      const confirmBackdrop = document.getElementById("confirm-modal-backdrop");
+      document.getElementById("btn-reset-audit").addEventListener("click", () => {
+        lastFocusedElement = document.activeElement;
+        confirmBackdrop.classList.remove("hidden");
+        confirmBackdrop.classList.add("flex");
+        document.getElementById("btn-confirm-cancel").focus();
+      });
+      document.getElementById("btn-confirm-cancel").addEventListener("click", () => {
+        confirmBackdrop.classList.add("hidden");
+        confirmBackdrop.classList.remove("flex");
+        if (lastFocusedElement) lastFocusedElement.focus();
+      });
+      document.getElementById("btn-confirm-yes").addEventListener("click", () => {
+        appState.checks = {};
+        appState.issues = [];
+        saveState();
+        confirmBackdrop.classList.add("hidden");
+        confirmBackdrop.classList.remove("flex");
+        renderAll();
+        announceToScreenReader("Tüm denetim verileri sıfırlandı.");
+      });
+
+      // İlk render
+      renderAll();
+    });
+  </script>
+</body>
+</html>
